@@ -1,0 +1,1 @@
+time="2026-03-29T16:59:29+02:00" level=warning msg="/home/prinon/Downloads/Data_engineering_poc_gdpr_1/docker-compose.yml: the attribute `version` is obsolete, it will be ignored, please remove it to avoid potential confusion"

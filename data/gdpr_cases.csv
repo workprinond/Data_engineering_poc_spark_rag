@@ -1,0 +1,501 @@
+case_id,country,company,fine_amount,decision_date,violation_type,text_content,summary
+GDPR-2024-0000,Italy,DataStore,458792,2025-06-19,Art. 6 Lawful processing,"Violation of Art. 32 Security. Fine: €458,792.",Art. 32 Security case
+GDPR-2024-0001,Netherlands,AdTech GmbH,766418,2025-04-04,Art. 32 Security,"Violation of Art. 6 Lawful processing. Fine: €766,418.",Art. 17 Right to erasure case
+GDPR-2024-0002,Italy,Ecommerce BV,691422,2025-12-07,Art. 33 Breach notification,"Violation of Art. 35 DPIA. Fine: €691,422.",Art. 17 Right to erasure case
+GDPR-2024-0003,France,TechCorp,519338,2025-11-11,Art. 6 Lawful processing,"Violation of Art. 35 DPIA. Fine: €519,338.",Art. 5 Data minimization case
+GDPR-2024-0004,Spain,AdTech GmbH,651184,2025-10-16,Art. 33 Breach notification,"Violation of Art. 32 Security. Fine: €651,184.",Art. 6 Lawful processing case
+GDPR-2024-0005,Germany,DataStore,7432865,2025-11-27,Art. 35 DPIA,"Violation of Art. 35 DPIA. Fine: €7,432,865.",Art. 35 DPIA case
+GDPR-2024-0006,Italy,TechCorp,690339,2025-10-18,Art. 32 Security,"Violation of Art. 33 Breach notification. Fine: €690,339.",Art. 5 Data minimization case
+GDPR-2024-0007,Spain,TechCorp,886554,2025-07-14,Art. 17 Right to erasure,"Violation of Art. 35 DPIA. Fine: €886,554.",Art. 17 Right to erasure case
+GDPR-2024-0008,Italy,AdTech GmbH,305243,2025-05-28,Art. 35 DPIA,"Violation of Art. 6 Lawful processing. Fine: €305,243.",Art. 33 Breach notification case
+GDPR-2024-0009,Spain,Ecommerce BV,915074,2025-08-09,Art. 35 DPIA,"Violation of Art. 33 Breach notification. Fine: €915,074.",Art. 32 Security case
+GDPR-2024-0010,Italy,DataStore,3534594,2025-04-07,Art. 35 DPIA,"Violation of Art. 6 Lawful processing. Fine: €3,534,594.",Art. 6 Lawful processing case
+GDPR-2024-0011,Spain,DataStore,832549,2025-09-13,Art. 5 Data minimization,"Violation of Art. 32 Security. Fine: €832,549.",Art. 5 Data minimization case
+GDPR-2024-0012,Germany,Ecommerce BV,235516,2025-05-15,Art. 17 Right to erasure,"Violation of Art. 33 Breach notification. Fine: €235,516.",Art. 5 Data minimization case
+GDPR-2024-0013,Italy,Ecommerce BV,491558,2025-05-27,Art. 6 Lawful processing,"Violation of Art. 5 Data minimization. Fine: €491,558.",Art. 32 Security case
+GDPR-2024-0014,Italy,AdTech GmbH,176056,2026-02-20,Art. 17 Right to erasure,"Violation of Art. 33 Breach notification. Fine: €176,056.",Art. 5 Data minimization case
+GDPR-2024-0015,France,DataStore,132127,2025-09-19,Art. 32 Security,"Violation of Art. 17 Right to erasure. Fine: €132,127.",Art. 35 DPIA case
+GDPR-2024-0016,Italy,Ecommerce BV,49321,2025-10-19,Art. 32 Security,"Violation of Art. 5 Data minimization. Fine: €49,321.",Art. 35 DPIA case
+GDPR-2024-0017,Netherlands,TechCorp,423800,2025-10-13,Art. 35 DPIA,"Violation of Art. 17 Right to erasure. Fine: €423,800.",Art. 35 DPIA case
+GDPR-2024-0018,Spain,Ecommerce BV,11822,2025-10-13,Art. 5 Data minimization,"Violation of Art. 6 Lawful processing. Fine: €11,822.",Art. 35 DPIA case
+GDPR-2024-0019,Italy,DataStore,369450,2025-12-05,Art. 33 Breach notification,"Violation of Art. 32 Security. Fine: €369,450.",Art. 5 Data minimization case
+GDPR-2024-0020,Netherlands,DataStore,267760,2025-04-13,Art. 5 Data minimization,"Violation of Art. 32 Security. Fine: €267,760.",Art. 17 Right to erasure case
+GDPR-2024-0021,Netherlands,Ecommerce BV,248190,2025-05-23,Art. 33 Breach notification,"Violation of Art. 32 Security. Fine: €248,190.",Art. 5 Data minimization case
+GDPR-2024-0022,Germany,Ecommerce BV,314490,2025-05-14,Art. 32 Security,"Violation of Art. 6 Lawful processing. Fine: €314,490.",Art. 17 Right to erasure case
+GDPR-2024-0023,France,TechCorp,232326,2025-05-01,Art. 6 Lawful processing,"Violation of Art. 5 Data minimization. Fine: €232,326.",Art. 33 Breach notification case
+GDPR-2024-0024,Spain,TechCorp,235852,2025-09-07,Art. 33 Breach notification,"Violation of Art. 35 DPIA. Fine: €235,852.",Art. 35 DPIA case
+GDPR-2024-0025,Spain,DataStore,417755,2025-06-19,Art. 17 Right to erasure,"Violation of Art. 35 DPIA. Fine: €417,755.",Art. 33 Breach notification case
+GDPR-2024-0026,France,CloudSystems,688479,2026-01-14,Art. 17 Right to erasure,"Violation of Art. 33 Breach notification. Fine: €688,479.",Art. 17 Right to erasure case
+GDPR-2024-0027,Germany,CloudSystems,12212781,2025-12-21,Art. 5 Data minimization,"Violation of Art. 33 Breach notification. Fine: €12,212,781.",Art. 17 Right to erasure case
+GDPR-2024-0028,Spain,DataStore,524564,2026-02-26,Art. 33 Breach notification,"Violation of Art. 33 Breach notification. Fine: €524,564.",Art. 33 Breach notification case
+GDPR-2024-0029,Spain,AdTech GmbH,799705,2026-02-21,Art. 5 Data minimization,"Violation of Art. 6 Lawful processing. Fine: €799,705.",Art. 5 Data minimization case
+GDPR-2024-0030,Spain,Ecommerce BV,38843702,2025-09-07,Art. 17 Right to erasure,"Violation of Art. 35 DPIA. Fine: €38,843,702.",Art. 32 Security case
+GDPR-2024-0031,Germany,DataStore,899363,2025-12-25,Art. 5 Data minimization,"Violation of Art. 6 Lawful processing. Fine: €899,363.",Art. 6 Lawful processing case
+GDPR-2024-0032,Spain,AdTech GmbH,500409,2025-10-16,Art. 6 Lawful processing,"Violation of Art. 17 Right to erasure. Fine: €500,409.",Art. 33 Breach notification case
+GDPR-2024-0033,Spain,DataStore,10230,2026-01-12,Art. 5 Data minimization,"Violation of Art. 5 Data minimization. Fine: €10,230.",Art. 6 Lawful processing case
+GDPR-2024-0034,France,DataStore,615439,2025-06-11,Art. 6 Lawful processing,"Violation of Art. 35 DPIA. Fine: €615,439.",Art. 33 Breach notification case
+GDPR-2024-0035,France,TechCorp,58802,2025-07-30,Art. 32 Security,"Violation of Art. 32 Security. Fine: €58,802.",Art. 32 Security case
+GDPR-2024-0036,Netherlands,Ecommerce BV,646040,2025-06-06,Art. 5 Data minimization,"Violation of Art. 33 Breach notification. Fine: €646,040.",Art. 6 Lawful processing case
+GDPR-2024-0037,Italy,TechCorp,760616,2025-07-21,Art. 6 Lawful processing,"Violation of Art. 5 Data minimization. Fine: €760,616.",Art. 17 Right to erasure case
+GDPR-2024-0038,France,Ecommerce BV,295310,2025-12-02,Art. 32 Security,"Violation of Art. 32 Security. Fine: €295,310.",Art. 35 DPIA case
+GDPR-2024-0039,Italy,AdTech GmbH,938756,2025-12-07,Art. 17 Right to erasure,"Violation of Art. 5 Data minimization. Fine: €938,756.",Art. 17 Right to erasure case
+GDPR-2024-0040,Spain,DataStore,14697234,2025-08-29,Art. 33 Breach notification,"Violation of Art. 33 Breach notification. Fine: €14,697,234.",Art. 35 DPIA case
+GDPR-2024-0041,Italy,TechCorp,942947,2026-03-07,Art. 17 Right to erasure,"Violation of Art. 35 DPIA. Fine: €942,947.",Art. 35 DPIA case
+GDPR-2024-0042,France,TechCorp,205607,2025-10-17,Art. 32 Security,"Violation of Art. 6 Lawful processing. Fine: €205,607.",Art. 32 Security case
+GDPR-2024-0043,Netherlands,Ecommerce BV,639532,2026-02-26,Art. 35 DPIA,"Violation of Art. 35 DPIA. Fine: €639,532.",Art. 17 Right to erasure case
+GDPR-2024-0044,Germany,AdTech GmbH,10322432,2025-11-19,Art. 32 Security,"Violation of Art. 32 Security. Fine: €10,322,432.",Art. 32 Security case
+GDPR-2024-0045,Spain,DataStore,17884497,2025-11-16,Art. 33 Breach notification,"Violation of Art. 33 Breach notification. Fine: €17,884,497.",Art. 35 DPIA case
+GDPR-2024-0046,Germany,Ecommerce BV,144369,2025-11-04,Art. 32 Security,"Violation of Art. 35 DPIA. Fine: €144,369.",Art. 32 Security case
+GDPR-2024-0047,Spain,AdTech GmbH,411315,2025-07-19,Art. 6 Lawful processing,"Violation of Art. 33 Breach notification. Fine: €411,315.",Art. 32 Security case
+GDPR-2024-0048,Netherlands,CloudSystems,963605,2026-02-14,Art. 35 DPIA,"Violation of Art. 5 Data minimization. Fine: €963,605.",Art. 6 Lawful processing case
+GDPR-2024-0049,Italy,TechCorp,834169,2025-09-14,Art. 5 Data minimization,"Violation of Art. 6 Lawful processing. Fine: €834,169.",Art. 35 DPIA case
+GDPR-2024-0050,Netherlands,Ecommerce BV,475854,2026-03-29,Art. 17 Right to erasure,"Violation of Art. 5 Data minimization. Fine: €475,854.",Art. 6 Lawful processing case
+GDPR-2024-0051,Spain,CloudSystems,688720,2026-01-19,Art. 17 Right to erasure,"Violation of Art. 17 Right to erasure. Fine: €688,720.",Art. 5 Data minimization case
+GDPR-2024-0052,Spain,Ecommerce BV,656132,2026-01-22,Art. 6 Lawful processing,"Violation of Art. 32 Security. Fine: €656,132.",Art. 6 Lawful processing case
+GDPR-2024-0053,Germany,AdTech GmbH,676771,2025-05-31,Art. 6 Lawful processing,"Violation of Art. 35 DPIA. Fine: €676,771.",Art. 33 Breach notification case
+GDPR-2024-0054,Germany,Ecommerce BV,11459864,2025-10-04,Art. 17 Right to erasure,"Violation of Art. 5 Data minimization. Fine: €11,459,864.",Art. 6 Lawful processing case
+GDPR-2024-0055,France,CloudSystems,3169665,2026-02-10,Art. 17 Right to erasure,"Violation of Art. 32 Security. Fine: €3,169,665.",Art. 6 Lawful processing case
+GDPR-2024-0056,France,DataStore,5211121,2025-06-08,Art. 32 Security,"Violation of Art. 35 DPIA. Fine: €5,211,121.",Art. 33 Breach notification case
+GDPR-2024-0057,France,DataStore,891575,2025-11-21,Art. 33 Breach notification,"Violation of Art. 5 Data minimization. Fine: €891,575.",Art. 6 Lawful processing case
+GDPR-2024-0058,Italy,Ecommerce BV,492113,2025-08-20,Art. 17 Right to erasure,"Violation of Art. 5 Data minimization. Fine: €492,113.",Art. 32 Security case
+GDPR-2024-0059,France,AdTech GmbH,83759,2025-10-28,Art. 33 Breach notification,"Violation of Art. 6 Lawful processing. Fine: €83,759.",Art. 6 Lawful processing case
+GDPR-2024-0060,Italy,CloudSystems,208549,2025-10-15,Art. 5 Data minimization,"Violation of Art. 5 Data minimization. Fine: €208,549.",Art. 32 Security case
+GDPR-2024-0061,Spain,CloudSystems,43455885,2026-03-25,Art. 17 Right to erasure,"Violation of Art. 33 Breach notification. Fine: €43,455,885.",Art. 17 Right to erasure case
+GDPR-2024-0062,France,CloudSystems,468338,2026-03-15,Art. 6 Lawful processing,"Violation of Art. 35 DPIA. Fine: €468,338.",Art. 5 Data minimization case
+GDPR-2024-0063,Germany,DataStore,402955,2025-10-11,Art. 6 Lawful processing,"Violation of Art. 35 DPIA. Fine: €402,955.",Art. 35 DPIA case
+GDPR-2024-0064,Spain,CloudSystems,313217,2025-12-09,Art. 32 Security,"Violation of Art. 17 Right to erasure. Fine: €313,217.",Art. 17 Right to erasure case
+GDPR-2024-0065,Netherlands,CloudSystems,593654,2026-02-15,Art. 35 DPIA,"Violation of Art. 32 Security. Fine: €593,654.",Art. 5 Data minimization case
+GDPR-2024-0066,Netherlands,DataStore,239398,2026-01-22,Art. 35 DPIA,"Violation of Art. 33 Breach notification. Fine: €239,398.",Art. 35 DPIA case
+GDPR-2024-0067,France,AdTech GmbH,737580,2025-10-15,Art. 32 Security,"Violation of Art. 5 Data minimization. Fine: €737,580.",Art. 6 Lawful processing case
+GDPR-2024-0068,France,TechCorp,697948,2025-12-18,Art. 17 Right to erasure,"Violation of Art. 35 DPIA. Fine: €697,948.",Art. 5 Data minimization case
+GDPR-2024-0069,Germany,TechCorp,165753,2025-12-20,Art. 35 DPIA,"Violation of Art. 33 Breach notification. Fine: €165,753.",Art. 6 Lawful processing case
+GDPR-2024-0070,Germany,AdTech GmbH,804888,2025-09-08,Art. 32 Security,"Violation of Art. 17 Right to erasure. Fine: €804,888.",Art. 17 Right to erasure case
+GDPR-2024-0071,Spain,CloudSystems,260206,2025-08-31,Art. 6 Lawful processing,"Violation of Art. 17 Right to erasure. Fine: €260,206.",Art. 6 Lawful processing case
+GDPR-2024-0072,Italy,Ecommerce BV,735031,2025-11-05,Art. 6 Lawful processing,"Violation of Art. 6 Lawful processing. Fine: €735,031.",Art. 6 Lawful processing case
+GDPR-2024-0073,Spain,DataStore,166400,2025-09-02,Art. 5 Data minimization,"Violation of Art. 5 Data minimization. Fine: €166,400.",Art. 32 Security case
+GDPR-2024-0074,Germany,Ecommerce BV,655544,2025-07-13,Art. 33 Breach notification,"Violation of Art. 5 Data minimization. Fine: €655,544.",Art. 35 DPIA case
+GDPR-2024-0075,France,TechCorp,98690,2025-10-24,Art. 17 Right to erasure,"Violation of Art. 32 Security. Fine: €98,690.",Art. 35 DPIA case
+GDPR-2024-0076,Netherlands,DataStore,515651,2025-08-20,Art. 33 Breach notification,"Violation of Art. 17 Right to erasure. Fine: €515,651.",Art. 35 DPIA case
+GDPR-2024-0077,Germany,CloudSystems,273802,2026-03-21,Art. 5 Data minimization,"Violation of Art. 17 Right to erasure. Fine: €273,802.",Art. 35 DPIA case
+GDPR-2024-0078,Italy,Ecommerce BV,212452,2025-05-22,Art. 5 Data minimization,"Violation of Art. 5 Data minimization. Fine: €212,452.",Art. 5 Data minimization case
+GDPR-2024-0079,Spain,DataStore,179310,2026-01-03,Art. 17 Right to erasure,"Violation of Art. 6 Lawful processing. Fine: €179,310.",Art. 6 Lawful processing case
+GDPR-2024-0080,Italy,DataStore,152811,2025-07-18,Art. 6 Lawful processing,"Violation of Art. 6 Lawful processing. Fine: €152,811.",Art. 32 Security case
+GDPR-2024-0081,Netherlands,AdTech GmbH,370695,2025-06-14,Art. 5 Data minimization,"Violation of Art. 33 Breach notification. Fine: €370,695.",Art. 5 Data minimization case
+GDPR-2024-0082,Spain,AdTech GmbH,729103,2025-07-01,Art. 5 Data minimization,"Violation of Art. 5 Data minimization. Fine: €729,103.",Art. 35 DPIA case
+GDPR-2024-0083,Germany,Ecommerce BV,879559,2025-06-14,Art. 32 Security,"Violation of Art. 17 Right to erasure. Fine: €879,559.",Art. 6 Lawful processing case
+GDPR-2024-0084,Netherlands,DataStore,330031,2025-11-07,Art. 33 Breach notification,"Violation of Art. 33 Breach notification. Fine: €330,031.",Art. 33 Breach notification case
+GDPR-2024-0085,Italy,Ecommerce BV,653415,2026-02-11,Art. 5 Data minimization,"Violation of Art. 32 Security. Fine: €653,415.",Art. 35 DPIA case
+GDPR-2024-0086,Italy,AdTech GmbH,593085,2025-10-24,Art. 35 DPIA,"Violation of Art. 35 DPIA. Fine: €593,085.",Art. 33 Breach notification case
+GDPR-2024-0087,Spain,Ecommerce BV,431186,2026-01-14,Art. 17 Right to erasure,"Violation of Art. 32 Security. Fine: €431,186.",Art. 5 Data minimization case
+GDPR-2024-0088,Netherlands,TechCorp,660518,2025-05-24,Art. 33 Breach notification,"Violation of Art. 6 Lawful processing. Fine: €660,518.",Art. 5 Data minimization case
+GDPR-2024-0089,Italy,Ecommerce BV,52813,2025-06-25,Art. 17 Right to erasure,"Violation of Art. 5 Data minimization. Fine: €52,813.",Art. 33 Breach notification case
+GDPR-2024-0090,France,Ecommerce BV,659050,2025-04-20,Art. 17 Right to erasure,"Violation of Art. 33 Breach notification. Fine: €659,050.",Art. 32 Security case
+GDPR-2024-0091,Germany,TechCorp,499819,2026-02-21,Art. 33 Breach notification,"Violation of Art. 6 Lawful processing. Fine: €499,819.",Art. 35 DPIA case
+GDPR-2024-0092,Netherlands,AdTech GmbH,19819,2025-12-15,Art. 5 Data minimization,"Violation of Art. 6 Lawful processing. Fine: €19,819.",Art. 33 Breach notification case
+GDPR-2024-0093,France,DataStore,416047,2025-05-21,Art. 5 Data minimization,"Violation of Art. 5 Data minimization. Fine: €416,047.",Art. 6 Lawful processing case
+GDPR-2024-0094,Italy,CloudSystems,870119,2025-11-03,Art. 32 Security,"Violation of Art. 35 DPIA. Fine: €870,119.",Art. 32 Security case
+GDPR-2024-0095,Netherlands,TechCorp,15351428,2026-01-27,Art. 32 Security,"Violation of Art. 35 DPIA. Fine: €15,351,428.",Art. 17 Right to erasure case
+GDPR-2024-0096,Spain,AdTech GmbH,14848107,2026-03-21,Art. 35 DPIA,"Violation of Art. 33 Breach notification. Fine: €14,848,107.",Art. 35 DPIA case
+GDPR-2024-0097,Spain,DataStore,769969,2025-11-03,Art. 5 Data minimization,"Violation of Art. 32 Security. Fine: €769,969.",Art. 33 Breach notification case
+GDPR-2024-0098,Italy,DataStore,383546,2025-04-13,Art. 33 Breach notification,"Violation of Art. 6 Lawful processing. Fine: €383,546.",Art. 35 DPIA case
+GDPR-2024-0099,Italy,TechCorp,12063718,2025-04-14,Art. 5 Data minimization,"Violation of Art. 35 DPIA. Fine: €12,063,718.",Art. 5 Data minimization case
+GDPR-2024-0100,Netherlands,TechCorp,913990,2025-08-06,Art. 35 DPIA,"Violation of Art. 33 Breach notification. Fine: €913,990.",Art. 35 DPIA case
+GDPR-2024-0101,Germany,TechCorp,37247047,2025-09-25,Art. 5 Data minimization,"Violation of Art. 32 Security. Fine: €37,247,047.",Art. 17 Right to erasure case
+GDPR-2024-0102,Germany,TechCorp,22441432,2025-11-19,Art. 33 Breach notification,"Violation of Art. 5 Data minimization. Fine: €22,441,432.",Art. 5 Data minimization case
+GDPR-2024-0103,Spain,TechCorp,233647,2025-12-24,Art. 32 Security,"Violation of Art. 5 Data minimization. Fine: €233,647.",Art. 6 Lawful processing case
+GDPR-2024-0104,Spain,AdTech GmbH,11762484,2025-08-13,Art. 6 Lawful processing,"Violation of Art. 33 Breach notification. Fine: €11,762,484.",Art. 6 Lawful processing case
+GDPR-2024-0105,Italy,AdTech GmbH,41763,2025-10-30,Art. 35 DPIA,"Violation of Art. 32 Security. Fine: €41,763.",Art. 6 Lawful processing case
+GDPR-2024-0106,Spain,AdTech GmbH,117601,2025-08-11,Art. 33 Breach notification,"Violation of Art. 35 DPIA. Fine: €117,601.",Art. 6 Lawful processing case
+GDPR-2024-0107,Italy,TechCorp,867350,2025-07-11,Art. 32 Security,"Violation of Art. 32 Security. Fine: €867,350.",Art. 32 Security case
+GDPR-2024-0108,Germany,AdTech GmbH,133056,2025-07-12,Art. 5 Data minimization,"Violation of Art. 33 Breach notification. Fine: €133,056.",Art. 6 Lawful processing case
+GDPR-2024-0109,Spain,CloudSystems,306236,2025-11-08,Art. 6 Lawful processing,"Violation of Art. 33 Breach notification. Fine: €306,236.",Art. 32 Security case
+GDPR-2024-0110,Spain,Ecommerce BV,280953,2025-07-05,Art. 35 DPIA,"Violation of Art. 17 Right to erasure. Fine: €280,953.",Art. 5 Data minimization case
+GDPR-2024-0111,Italy,TechCorp,5884727,2026-02-26,Art. 5 Data minimization,"Violation of Art. 17 Right to erasure. Fine: €5,884,727.",Art. 17 Right to erasure case
+GDPR-2024-0112,Italy,DataStore,350190,2025-09-29,Art. 6 Lawful processing,"Violation of Art. 35 DPIA. Fine: €350,190.",Art. 32 Security case
+GDPR-2024-0113,France,AdTech GmbH,876954,2026-01-18,Art. 32 Security,"Violation of Art. 33 Breach notification. Fine: €876,954.",Art. 5 Data minimization case
+GDPR-2024-0114,Netherlands,Ecommerce BV,541469,2025-04-17,Art. 32 Security,"Violation of Art. 6 Lawful processing. Fine: €541,469.",Art. 33 Breach notification case
+GDPR-2024-0115,Netherlands,AdTech GmbH,109872,2026-02-25,Art. 33 Breach notification,"Violation of Art. 33 Breach notification. Fine: €109,872.",Art. 33 Breach notification case
+GDPR-2024-0116,Spain,TechCorp,247780,2026-01-16,Art. 6 Lawful processing,"Violation of Art. 35 DPIA. Fine: €247,780.",Art. 35 DPIA case
+GDPR-2024-0117,Spain,AdTech GmbH,589304,2025-11-09,Art. 5 Data minimization,"Violation of Art. 6 Lawful processing. Fine: €589,304.",Art. 17 Right to erasure case
+GDPR-2024-0118,Italy,Ecommerce BV,38407002,2025-03-31,Art. 5 Data minimization,"Violation of Art. 35 DPIA. Fine: €38,407,002.",Art. 35 DPIA case
+GDPR-2024-0119,Spain,AdTech GmbH,201130,2026-01-05,Art. 32 Security,"Violation of Art. 5 Data minimization. Fine: €201,130.",Art. 5 Data minimization case
+GDPR-2024-0120,Netherlands,TechCorp,992432,2025-04-23,Art. 32 Security,"Violation of Art. 5 Data minimization. Fine: €992,432.",Art. 32 Security case
+GDPR-2024-0121,Spain,CloudSystems,39164135,2025-12-17,Art. 33 Breach notification,"Violation of Art. 6 Lawful processing. Fine: €39,164,135.",Art. 32 Security case
+GDPR-2024-0122,France,CloudSystems,680541,2026-01-08,Art. 33 Breach notification,"Violation of Art. 5 Data minimization. Fine: €680,541.",Art. 35 DPIA case
+GDPR-2024-0123,Germany,DataStore,677602,2025-08-13,Art. 5 Data minimization,"Violation of Art. 17 Right to erasure. Fine: €677,602.",Art. 33 Breach notification case
+GDPR-2024-0124,Italy,AdTech GmbH,247722,2025-07-15,Art. 17 Right to erasure,"Violation of Art. 32 Security. Fine: €247,722.",Art. 6 Lawful processing case
+GDPR-2024-0125,France,TechCorp,675013,2025-12-08,Art. 35 DPIA,"Violation of Art. 33 Breach notification. Fine: €675,013.",Art. 17 Right to erasure case
+GDPR-2024-0126,Germany,TechCorp,589717,2025-05-15,Art. 32 Security,"Violation of Art. 33 Breach notification. Fine: €589,717.",Art. 35 DPIA case
+GDPR-2024-0127,Spain,DataStore,547409,2025-12-13,Art. 33 Breach notification,"Violation of Art. 17 Right to erasure. Fine: €547,409.",Art. 35 DPIA case
+GDPR-2024-0128,France,DataStore,6784156,2026-01-29,Art. 35 DPIA,"Violation of Art. 6 Lawful processing. Fine: €6,784,156.",Art. 17 Right to erasure case
+GDPR-2024-0129,France,CloudSystems,17033426,2026-01-31,Art. 6 Lawful processing,"Violation of Art. 35 DPIA. Fine: €17,033,426.",Art. 6 Lawful processing case
+GDPR-2024-0130,Italy,TechCorp,502917,2025-08-15,Art. 6 Lawful processing,"Violation of Art. 35 DPIA. Fine: €502,917.",Art. 32 Security case
+GDPR-2024-0131,France,TechCorp,34252,2026-01-09,Art. 17 Right to erasure,"Violation of Art. 35 DPIA. Fine: €34,252.",Art. 33 Breach notification case
+GDPR-2024-0132,France,CloudSystems,206159,2026-03-30,Art. 5 Data minimization,"Violation of Art. 33 Breach notification. Fine: €206,159.",Art. 32 Security case
+GDPR-2024-0133,Germany,CloudSystems,91138,2025-11-14,Art. 6 Lawful processing,"Violation of Art. 32 Security. Fine: €91,138.",Art. 35 DPIA case
+GDPR-2024-0134,Netherlands,Ecommerce BV,373354,2025-09-08,Art. 35 DPIA,"Violation of Art. 5 Data minimization. Fine: €373,354.",Art. 17 Right to erasure case
+GDPR-2024-0135,Spain,AdTech GmbH,1127797,2025-12-13,Art. 17 Right to erasure,"Violation of Art. 5 Data minimization. Fine: €1,127,797.",Art. 32 Security case
+GDPR-2024-0136,Netherlands,TechCorp,829954,2025-07-04,Art. 35 DPIA,"Violation of Art. 32 Security. Fine: €829,954.",Art. 32 Security case
+GDPR-2024-0137,Germany,DataStore,18224368,2025-05-03,Art. 32 Security,"Violation of Art. 6 Lawful processing. Fine: €18,224,368.",Art. 33 Breach notification case
+GDPR-2024-0138,Germany,AdTech GmbH,14179221,2026-02-11,Art. 32 Security,"Violation of Art. 32 Security. Fine: €14,179,221.",Art. 32 Security case
+GDPR-2024-0139,Germany,DataStore,670620,2025-05-18,Art. 33 Breach notification,"Violation of Art. 33 Breach notification. Fine: €670,620.",Art. 33 Breach notification case
+GDPR-2024-0140,Germany,TechCorp,184651,2025-07-07,Art. 32 Security,"Violation of Art. 5 Data minimization. Fine: €184,651.",Art. 5 Data minimization case
+GDPR-2024-0141,Spain,Ecommerce BV,541232,2025-10-22,Art. 33 Breach notification,"Violation of Art. 6 Lawful processing. Fine: €541,232.",Art. 17 Right to erasure case
+GDPR-2024-0142,France,AdTech GmbH,507350,2026-01-25,Art. 33 Breach notification,"Violation of Art. 32 Security. Fine: €507,350.",Art. 6 Lawful processing case
+GDPR-2024-0143,Italy,CloudSystems,982489,2026-03-20,Art. 17 Right to erasure,"Violation of Art. 33 Breach notification. Fine: €982,489.",Art. 35 DPIA case
+GDPR-2024-0144,Italy,Ecommerce BV,3772289,2026-03-25,Art. 6 Lawful processing,"Violation of Art. 6 Lawful processing. Fine: €3,772,289.",Art. 35 DPIA case
+GDPR-2024-0145,Germany,AdTech GmbH,979928,2026-01-08,Art. 35 DPIA,"Violation of Art. 17 Right to erasure. Fine: €979,928.",Art. 32 Security case
+GDPR-2024-0146,Germany,DataStore,18592507,2025-11-26,Art. 6 Lawful processing,"Violation of Art. 17 Right to erasure. Fine: €18,592,507.",Art. 33 Breach notification case
+GDPR-2024-0147,France,TechCorp,11602222,2026-02-06,Art. 33 Breach notification,"Violation of Art. 32 Security. Fine: €11,602,222.",Art. 5 Data minimization case
+GDPR-2024-0148,Italy,Ecommerce BV,67849,2025-05-13,Art. 5 Data minimization,"Violation of Art. 35 DPIA. Fine: €67,849.",Art. 6 Lawful processing case
+GDPR-2024-0149,Spain,CloudSystems,2677779,2025-04-19,Art. 6 Lawful processing,"Violation of Art. 17 Right to erasure. Fine: €2,677,779.",Art. 35 DPIA case
+GDPR-2024-0150,Netherlands,Ecommerce BV,6548939,2025-12-18,Art. 6 Lawful processing,"Violation of Art. 17 Right to erasure. Fine: €6,548,939.",Art. 17 Right to erasure case
+GDPR-2024-0151,Germany,Ecommerce BV,998397,2025-09-23,Art. 6 Lawful processing,"Violation of Art. 35 DPIA. Fine: €998,397.",Art. 17 Right to erasure case
+GDPR-2024-0152,Germany,Ecommerce BV,241744,2026-02-19,Art. 32 Security,"Violation of Art. 6 Lawful processing. Fine: €241,744.",Art. 6 Lawful processing case
+GDPR-2024-0153,Germany,TechCorp,756078,2025-09-25,Art. 6 Lawful processing,"Violation of Art. 35 DPIA. Fine: €756,078.",Art. 5 Data minimization case
+GDPR-2024-0154,France,Ecommerce BV,804715,2025-03-31,Art. 5 Data minimization,"Violation of Art. 32 Security. Fine: €804,715.",Art. 6 Lawful processing case
+GDPR-2024-0155,Italy,Ecommerce BV,193717,2026-01-14,Art. 33 Breach notification,"Violation of Art. 35 DPIA. Fine: €193,717.",Art. 17 Right to erasure case
+GDPR-2024-0156,Germany,CloudSystems,888204,2026-02-25,Art. 17 Right to erasure,"Violation of Art. 33 Breach notification. Fine: €888,204.",Art. 17 Right to erasure case
+GDPR-2024-0157,Germany,Ecommerce BV,27019980,2025-09-15,Art. 5 Data minimization,"Violation of Art. 5 Data minimization. Fine: €27,019,980.",Art. 32 Security case
+GDPR-2024-0158,Italy,AdTech GmbH,531670,2026-01-13,Art. 32 Security,"Violation of Art. 17 Right to erasure. Fine: €531,670.",Art. 5 Data minimization case
+GDPR-2024-0159,Netherlands,Ecommerce BV,522801,2025-06-06,Art. 17 Right to erasure,"Violation of Art. 32 Security. Fine: €522,801.",Art. 35 DPIA case
+GDPR-2024-0160,Germany,TechCorp,885809,2025-08-26,Art. 6 Lawful processing,"Violation of Art. 33 Breach notification. Fine: €885,809.",Art. 33 Breach notification case
+GDPR-2024-0161,Italy,TechCorp,365793,2025-07-21,Art. 32 Security,"Violation of Art. 32 Security. Fine: €365,793.",Art. 6 Lawful processing case
+GDPR-2024-0162,Spain,CloudSystems,297557,2025-11-30,Art. 6 Lawful processing,"Violation of Art. 17 Right to erasure. Fine: €297,557.",Art. 32 Security case
+GDPR-2024-0163,Germany,TechCorp,952497,2025-11-26,Art. 33 Breach notification,"Violation of Art. 33 Breach notification. Fine: €952,497.",Art. 6 Lawful processing case
+GDPR-2024-0164,Netherlands,AdTech GmbH,709873,2025-06-20,Art. 6 Lawful processing,"Violation of Art. 35 DPIA. Fine: €709,873.",Art. 33 Breach notification case
+GDPR-2024-0165,Netherlands,DataStore,902276,2025-12-09,Art. 6 Lawful processing,"Violation of Art. 17 Right to erasure. Fine: €902,276.",Art. 32 Security case
+GDPR-2024-0166,Netherlands,DataStore,16982795,2025-08-12,Art. 17 Right to erasure,"Violation of Art. 33 Breach notification. Fine: €16,982,795.",Art. 6 Lawful processing case
+GDPR-2024-0167,Netherlands,AdTech GmbH,3429179,2025-12-29,Art. 35 DPIA,"Violation of Art. 35 DPIA. Fine: €3,429,179.",Art. 32 Security case
+GDPR-2024-0168,Netherlands,AdTech GmbH,1136658,2025-07-04,Art. 35 DPIA,"Violation of Art. 35 DPIA. Fine: €1,136,658.",Art. 6 Lawful processing case
+GDPR-2024-0169,Germany,TechCorp,152803,2025-05-07,Art. 33 Breach notification,"Violation of Art. 5 Data minimization. Fine: €152,803.",Art. 6 Lawful processing case
+GDPR-2024-0170,Germany,AdTech GmbH,985413,2025-07-19,Art. 5 Data minimization,"Violation of Art. 5 Data minimization. Fine: €985,413.",Art. 35 DPIA case
+GDPR-2024-0171,Netherlands,TechCorp,410170,2026-01-08,Art. 33 Breach notification,"Violation of Art. 35 DPIA. Fine: €410,170.",Art. 5 Data minimization case
+GDPR-2024-0172,Germany,DataStore,118906,2025-04-30,Art. 33 Breach notification,"Violation of Art. 17 Right to erasure. Fine: €118,906.",Art. 5 Data minimization case
+GDPR-2024-0173,France,DataStore,498004,2025-05-28,Art. 33 Breach notification,"Violation of Art. 32 Security. Fine: €498,004.",Art. 17 Right to erasure case
+GDPR-2024-0174,France,DataStore,1610740,2025-12-13,Art. 32 Security,"Violation of Art. 35 DPIA. Fine: €1,610,740.",Art. 35 DPIA case
+GDPR-2024-0175,Spain,AdTech GmbH,421741,2025-11-16,Art. 17 Right to erasure,"Violation of Art. 33 Breach notification. Fine: €421,741.",Art. 33 Breach notification case
+GDPR-2024-0176,Germany,Ecommerce BV,53002,2025-04-09,Art. 32 Security,"Violation of Art. 35 DPIA. Fine: €53,002.",Art. 33 Breach notification case
+GDPR-2024-0177,Italy,CloudSystems,616726,2025-08-03,Art. 33 Breach notification,"Violation of Art. 35 DPIA. Fine: €616,726.",Art. 5 Data minimization case
+GDPR-2024-0178,Italy,CloudSystems,525650,2025-09-17,Art. 6 Lawful processing,"Violation of Art. 17 Right to erasure. Fine: €525,650.",Art. 6 Lawful processing case
+GDPR-2024-0179,Netherlands,TechCorp,11410545,2025-06-21,Art. 35 DPIA,"Violation of Art. 17 Right to erasure. Fine: €11,410,545.",Art. 17 Right to erasure case
+GDPR-2024-0180,Netherlands,Ecommerce BV,26803450,2025-09-02,Art. 32 Security,"Violation of Art. 35 DPIA. Fine: €26,803,450.",Art. 17 Right to erasure case
+GDPR-2024-0181,Italy,TechCorp,873437,2026-01-23,Art. 35 DPIA,"Violation of Art. 17 Right to erasure. Fine: €873,437.",Art. 17 Right to erasure case
+GDPR-2024-0182,Germany,TechCorp,999787,2025-05-27,Art. 33 Breach notification,"Violation of Art. 5 Data minimization. Fine: €999,787.",Art. 33 Breach notification case
+GDPR-2024-0183,France,DataStore,873481,2025-08-04,Art. 5 Data minimization,"Violation of Art. 5 Data minimization. Fine: €873,481.",Art. 33 Breach notification case
+GDPR-2024-0184,Germany,AdTech GmbH,843967,2025-07-24,Art. 6 Lawful processing,"Violation of Art. 17 Right to erasure. Fine: €843,967.",Art. 5 Data minimization case
+GDPR-2024-0185,Netherlands,AdTech GmbH,849263,2025-10-23,Art. 33 Breach notification,"Violation of Art. 35 DPIA. Fine: €849,263.",Art. 5 Data minimization case
+GDPR-2024-0186,Netherlands,CloudSystems,182234,2025-06-26,Art. 33 Breach notification,"Violation of Art. 5 Data minimization. Fine: €182,234.",Art. 35 DPIA case
+GDPR-2024-0187,Italy,CloudSystems,268313,2025-06-12,Art. 5 Data minimization,"Violation of Art. 5 Data minimization. Fine: €268,313.",Art. 33 Breach notification case
+GDPR-2024-0188,Spain,AdTech GmbH,67857,2026-03-22,Art. 6 Lawful processing,"Violation of Art. 17 Right to erasure. Fine: €67,857.",Art. 33 Breach notification case
+GDPR-2024-0189,Netherlands,DataStore,275328,2026-01-13,Art. 5 Data minimization,"Violation of Art. 35 DPIA. Fine: €275,328.",Art. 17 Right to erasure case
+GDPR-2024-0190,Netherlands,TechCorp,151793,2025-04-21,Art. 33 Breach notification,"Violation of Art. 17 Right to erasure. Fine: €151,793.",Art. 35 DPIA case
+GDPR-2024-0191,Spain,Ecommerce BV,400210,2025-09-08,Art. 33 Breach notification,"Violation of Art. 35 DPIA. Fine: €400,210.",Art. 33 Breach notification case
+GDPR-2024-0192,France,CloudSystems,710859,2025-04-09,Art. 35 DPIA,"Violation of Art. 35 DPIA. Fine: €710,859.",Art. 5 Data minimization case
+GDPR-2024-0193,Italy,DataStore,94169,2025-08-30,Art. 17 Right to erasure,"Violation of Art. 33 Breach notification. Fine: €94,169.",Art. 33 Breach notification case
+GDPR-2024-0194,Netherlands,TechCorp,583884,2026-01-18,Art. 6 Lawful processing,"Violation of Art. 32 Security. Fine: €583,884.",Art. 32 Security case
+GDPR-2024-0195,Netherlands,DataStore,541010,2025-10-12,Art. 32 Security,"Violation of Art. 35 DPIA. Fine: €541,010.",Art. 35 DPIA case
+GDPR-2024-0196,Italy,TechCorp,334696,2025-04-01,Art. 35 DPIA,"Violation of Art. 33 Breach notification. Fine: €334,696.",Art. 33 Breach notification case
+GDPR-2024-0197,Netherlands,AdTech GmbH,19651351,2025-12-12,Art. 33 Breach notification,"Violation of Art. 35 DPIA. Fine: €19,651,351.",Art. 6 Lawful processing case
+GDPR-2024-0198,Germany,Ecommerce BV,764803,2026-03-12,Art. 5 Data minimization,"Violation of Art. 35 DPIA. Fine: €764,803.",Art. 32 Security case
+GDPR-2024-0199,Italy,CloudSystems,15389929,2026-01-09,Art. 33 Breach notification,"Violation of Art. 35 DPIA. Fine: €15,389,929.",Art. 33 Breach notification case
+GDPR-2024-0200,Germany,CloudSystems,680748,2025-06-16,Art. 6 Lawful processing,"Violation of Art. 5 Data minimization. Fine: €680,748.",Art. 5 Data minimization case
+GDPR-2024-0201,Netherlands,DataStore,933991,2025-07-22,Art. 35 DPIA,"Violation of Art. 33 Breach notification. Fine: €933,991.",Art. 17 Right to erasure case
+GDPR-2024-0202,Spain,TechCorp,461377,2025-07-07,Art. 35 DPIA,"Violation of Art. 32 Security. Fine: €461,377.",Art. 35 DPIA case
+GDPR-2024-0203,France,AdTech GmbH,705994,2025-09-08,Art. 32 Security,"Violation of Art. 17 Right to erasure. Fine: €705,994.",Art. 33 Breach notification case
+GDPR-2024-0204,Germany,AdTech GmbH,9564152,2025-05-03,Art. 32 Security,"Violation of Art. 6 Lawful processing. Fine: €9,564,152.",Art. 5 Data minimization case
+GDPR-2024-0205,France,AdTech GmbH,240037,2026-03-20,Art. 5 Data minimization,"Violation of Art. 5 Data minimization. Fine: €240,037.",Art. 5 Data minimization case
+GDPR-2024-0206,France,CloudSystems,742453,2025-11-11,Art. 32 Security,"Violation of Art. 35 DPIA. Fine: €742,453.",Art. 5 Data minimization case
+GDPR-2024-0207,Netherlands,DataStore,37625,2025-08-31,Art. 32 Security,"Violation of Art. 5 Data minimization. Fine: €37,625.",Art. 6 Lawful processing case
+GDPR-2024-0208,Netherlands,Ecommerce BV,571921,2025-12-15,Art. 33 Breach notification,"Violation of Art. 6 Lawful processing. Fine: €571,921.",Art. 35 DPIA case
+GDPR-2024-0209,Netherlands,CloudSystems,277003,2026-03-26,Art. 32 Security,"Violation of Art. 5 Data minimization. Fine: €277,003.",Art. 35 DPIA case
+GDPR-2024-0210,Germany,Ecommerce BV,211511,2025-06-11,Art. 32 Security,"Violation of Art. 5 Data minimization. Fine: €211,511.",Art. 33 Breach notification case
+GDPR-2024-0211,Netherlands,TechCorp,287469,2025-06-14,Art. 33 Breach notification,"Violation of Art. 32 Security. Fine: €287,469.",Art. 35 DPIA case
+GDPR-2024-0212,Netherlands,TechCorp,427952,2025-04-03,Art. 17 Right to erasure,"Violation of Art. 35 DPIA. Fine: €427,952.",Art. 32 Security case
+GDPR-2024-0213,Italy,DataStore,622171,2025-04-30,Art. 35 DPIA,"Violation of Art. 32 Security. Fine: €622,171.",Art. 35 DPIA case
+GDPR-2024-0214,France,DataStore,404648,2025-05-12,Art. 6 Lawful processing,"Violation of Art. 32 Security. Fine: €404,648.",Art. 35 DPIA case
+GDPR-2024-0215,Germany,Ecommerce BV,660426,2025-04-26,Art. 35 DPIA,"Violation of Art. 32 Security. Fine: €660,426.",Art. 6 Lawful processing case
+GDPR-2024-0216,Netherlands,DataStore,995865,2025-06-04,Art. 33 Breach notification,"Violation of Art. 33 Breach notification. Fine: €995,865.",Art. 32 Security case
+GDPR-2024-0217,Netherlands,Ecommerce BV,936876,2026-01-12,Art. 32 Security,"Violation of Art. 32 Security. Fine: €936,876.",Art. 5 Data minimization case
+GDPR-2024-0218,Spain,AdTech GmbH,457984,2026-03-20,Art. 33 Breach notification,"Violation of Art. 35 DPIA. Fine: €457,984.",Art. 5 Data minimization case
+GDPR-2024-0219,Italy,Ecommerce BV,878537,2025-12-31,Art. 32 Security,"Violation of Art. 33 Breach notification. Fine: €878,537.",Art. 32 Security case
+GDPR-2024-0220,France,DataStore,735548,2025-04-14,Art. 6 Lawful processing,"Violation of Art. 32 Security. Fine: €735,548.",Art. 35 DPIA case
+GDPR-2024-0221,Spain,DataStore,869726,2025-09-21,Art. 33 Breach notification,"Violation of Art. 35 DPIA. Fine: €869,726.",Art. 35 DPIA case
+GDPR-2024-0222,France,TechCorp,253912,2026-01-07,Art. 33 Breach notification,"Violation of Art. 32 Security. Fine: €253,912.",Art. 5 Data minimization case
+GDPR-2024-0223,Spain,AdTech GmbH,982433,2025-10-03,Art. 17 Right to erasure,"Violation of Art. 32 Security. Fine: €982,433.",Art. 5 Data minimization case
+GDPR-2024-0224,Italy,DataStore,361248,2026-01-05,Art. 32 Security,"Violation of Art. 33 Breach notification. Fine: €361,248.",Art. 5 Data minimization case
+GDPR-2024-0225,France,AdTech GmbH,925260,2025-04-07,Art. 17 Right to erasure,"Violation of Art. 35 DPIA. Fine: €925,260.",Art. 17 Right to erasure case
+GDPR-2024-0226,Germany,AdTech GmbH,237704,2025-06-24,Art. 32 Security,"Violation of Art. 17 Right to erasure. Fine: €237,704.",Art. 5 Data minimization case
+GDPR-2024-0227,Italy,DataStore,238903,2026-03-08,Art. 33 Breach notification,"Violation of Art. 5 Data minimization. Fine: €238,903.",Art. 32 Security case
+GDPR-2024-0228,France,Ecommerce BV,523923,2026-01-26,Art. 35 DPIA,"Violation of Art. 35 DPIA. Fine: €523,923.",Art. 32 Security case
+GDPR-2024-0229,Spain,Ecommerce BV,947215,2025-04-24,Art. 5 Data minimization,"Violation of Art. 17 Right to erasure. Fine: €947,215.",Art. 33 Breach notification case
+GDPR-2024-0230,Netherlands,AdTech GmbH,12472689,2025-09-12,Art. 32 Security,"Violation of Art. 6 Lawful processing. Fine: €12,472,689.",Art. 35 DPIA case
+GDPR-2024-0231,France,DataStore,734089,2025-07-05,Art. 35 DPIA,"Violation of Art. 5 Data minimization. Fine: €734,089.",Art. 6 Lawful processing case
+GDPR-2024-0232,Germany,TechCorp,237251,2025-07-15,Art. 17 Right to erasure,"Violation of Art. 6 Lawful processing. Fine: €237,251.",Art. 5 Data minimization case
+GDPR-2024-0233,Netherlands,CloudSystems,1787897,2025-11-14,Art. 35 DPIA,"Violation of Art. 32 Security. Fine: €1,787,897.",Art. 5 Data minimization case
+GDPR-2024-0234,France,AdTech GmbH,18413509,2026-01-29,Art. 35 DPIA,"Violation of Art. 32 Security. Fine: €18,413,509.",Art. 6 Lawful processing case
+GDPR-2024-0235,Italy,AdTech GmbH,285160,2026-02-26,Art. 33 Breach notification,"Violation of Art. 33 Breach notification. Fine: €285,160.",Art. 17 Right to erasure case
+GDPR-2024-0236,Spain,DataStore,551340,2025-09-19,Art. 5 Data minimization,"Violation of Art. 35 DPIA. Fine: €551,340.",Art. 35 DPIA case
+GDPR-2024-0237,Italy,CloudSystems,16464627,2025-08-17,Art. 6 Lawful processing,"Violation of Art. 35 DPIA. Fine: €16,464,627.",Art. 35 DPIA case
+GDPR-2024-0238,Netherlands,TechCorp,33494679,2026-02-11,Art. 17 Right to erasure,"Violation of Art. 32 Security. Fine: €33,494,679.",Art. 5 Data minimization case
+GDPR-2024-0239,Germany,AdTech GmbH,648128,2025-05-14,Art. 33 Breach notification,"Violation of Art. 32 Security. Fine: €648,128.",Art. 33 Breach notification case
+GDPR-2024-0240,Netherlands,AdTech GmbH,13227608,2025-08-27,Art. 32 Security,"Violation of Art. 17 Right to erasure. Fine: €13,227,608.",Art. 17 Right to erasure case
+GDPR-2024-0241,Netherlands,Ecommerce BV,527970,2026-01-21,Art. 33 Breach notification,"Violation of Art. 17 Right to erasure. Fine: €527,970.",Art. 33 Breach notification case
+GDPR-2024-0242,France,Ecommerce BV,3303250,2025-08-25,Art. 6 Lawful processing,"Violation of Art. 6 Lawful processing. Fine: €3,303,250.",Art. 6 Lawful processing case
+GDPR-2024-0243,Italy,CloudSystems,7222389,2026-01-07,Art. 5 Data minimization,"Violation of Art. 32 Security. Fine: €7,222,389.",Art. 6 Lawful processing case
+GDPR-2024-0244,Italy,Ecommerce BV,679439,2025-10-10,Art. 33 Breach notification,"Violation of Art. 5 Data minimization. Fine: €679,439.",Art. 32 Security case
+GDPR-2024-0245,Italy,Ecommerce BV,9509780,2026-01-15,Art. 33 Breach notification,"Violation of Art. 33 Breach notification. Fine: €9,509,780.",Art. 17 Right to erasure case
+GDPR-2024-0246,Germany,Ecommerce BV,33096740,2025-09-14,Art. 6 Lawful processing,"Violation of Art. 6 Lawful processing. Fine: €33,096,740.",Art. 32 Security case
+GDPR-2024-0247,Spain,CloudSystems,5318140,2025-10-07,Art. 17 Right to erasure,"Violation of Art. 5 Data minimization. Fine: €5,318,140.",Art. 5 Data minimization case
+GDPR-2024-0248,Italy,CloudSystems,57638,2025-04-12,Art. 5 Data minimization,"Violation of Art. 32 Security. Fine: €57,638.",Art. 6 Lawful processing case
+GDPR-2024-0249,Italy,AdTech GmbH,996525,2025-09-21,Art. 5 Data minimization,"Violation of Art. 6 Lawful processing. Fine: €996,525.",Art. 35 DPIA case
+GDPR-2024-0250,Italy,AdTech GmbH,582645,2026-02-14,Art. 6 Lawful processing,"Violation of Art. 6 Lawful processing. Fine: €582,645.",Art. 35 DPIA case
+GDPR-2024-0251,Spain,DataStore,469085,2026-01-09,Art. 6 Lawful processing,"Violation of Art. 35 DPIA. Fine: €469,085.",Art. 5 Data minimization case
+GDPR-2024-0252,Germany,TechCorp,866242,2025-08-08,Art. 32 Security,"Violation of Art. 5 Data minimization. Fine: €866,242.",Art. 33 Breach notification case
+GDPR-2024-0253,Spain,AdTech GmbH,814384,2025-12-01,Art. 32 Security,"Violation of Art. 5 Data minimization. Fine: €814,384.",Art. 6 Lawful processing case
+GDPR-2024-0254,Germany,AdTech GmbH,122043,2025-09-08,Art. 35 DPIA,"Violation of Art. 33 Breach notification. Fine: €122,043.",Art. 33 Breach notification case
+GDPR-2024-0255,Spain,CloudSystems,764497,2025-10-31,Art. 33 Breach notification,"Violation of Art. 33 Breach notification. Fine: €764,497.",Art. 35 DPIA case
+GDPR-2024-0256,Italy,AdTech GmbH,33259,2026-01-02,Art. 32 Security,"Violation of Art. 33 Breach notification. Fine: €33,259.",Art. 17 Right to erasure case
+GDPR-2024-0257,Netherlands,CloudSystems,714310,2025-10-11,Art. 17 Right to erasure,"Violation of Art. 5 Data minimization. Fine: €714,310.",Art. 17 Right to erasure case
+GDPR-2024-0258,Netherlands,DataStore,617966,2025-08-08,Art. 32 Security,"Violation of Art. 32 Security. Fine: €617,966.",Art. 6 Lawful processing case
+GDPR-2024-0259,France,CloudSystems,212273,2025-05-12,Art. 6 Lawful processing,"Violation of Art. 32 Security. Fine: €212,273.",Art. 17 Right to erasure case
+GDPR-2024-0260,Spain,CloudSystems,12075773,2025-12-04,Art. 5 Data minimization,"Violation of Art. 35 DPIA. Fine: €12,075,773.",Art. 5 Data minimization case
+GDPR-2024-0261,France,AdTech GmbH,13024734,2025-06-04,Art. 35 DPIA,"Violation of Art. 6 Lawful processing. Fine: €13,024,734.",Art. 6 Lawful processing case
+GDPR-2024-0262,France,CloudSystems,16479030,2025-04-22,Art. 32 Security,"Violation of Art. 35 DPIA. Fine: €16,479,030.",Art. 6 Lawful processing case
+GDPR-2024-0263,Italy,DataStore,28879049,2025-08-25,Art. 5 Data minimization,"Violation of Art. 33 Breach notification. Fine: €28,879,049.",Art. 33 Breach notification case
+GDPR-2024-0264,Italy,TechCorp,274897,2025-09-17,Art. 35 DPIA,"Violation of Art. 32 Security. Fine: €274,897.",Art. 5 Data minimization case
+GDPR-2024-0265,Italy,AdTech GmbH,979908,2025-06-18,Art. 5 Data minimization,"Violation of Art. 17 Right to erasure. Fine: €979,908.",Art. 5 Data minimization case
+GDPR-2024-0266,Italy,AdTech GmbH,484355,2026-01-23,Art. 33 Breach notification,"Violation of Art. 5 Data minimization. Fine: €484,355.",Art. 5 Data minimization case
+GDPR-2024-0267,Italy,TechCorp,651317,2026-01-10,Art. 32 Security,"Violation of Art. 32 Security. Fine: €651,317.",Art. 17 Right to erasure case
+GDPR-2024-0268,Italy,CloudSystems,9576017,2025-06-06,Art. 17 Right to erasure,"Violation of Art. 17 Right to erasure. Fine: €9,576,017.",Art. 17 Right to erasure case
+GDPR-2024-0269,France,AdTech GmbH,162643,2026-01-30,Art. 32 Security,"Violation of Art. 6 Lawful processing. Fine: €162,643.",Art. 33 Breach notification case
+GDPR-2024-0270,France,DataStore,872749,2025-07-11,Art. 33 Breach notification,"Violation of Art. 32 Security. Fine: €872,749.",Art. 6 Lawful processing case
+GDPR-2024-0271,Spain,DataStore,49731,2025-05-18,Art. 5 Data minimization,"Violation of Art. 35 DPIA. Fine: €49,731.",Art. 17 Right to erasure case
+GDPR-2024-0272,Germany,Ecommerce BV,589954,2026-03-29,Art. 5 Data minimization,"Violation of Art. 33 Breach notification. Fine: €589,954.",Art. 35 DPIA case
+GDPR-2024-0273,Spain,CloudSystems,907325,2026-01-26,Art. 32 Security,"Violation of Art. 35 DPIA. Fine: €907,325.",Art. 5 Data minimization case
+GDPR-2024-0274,Netherlands,DataStore,889769,2025-06-28,Art. 32 Security,"Violation of Art. 32 Security. Fine: €889,769.",Art. 32 Security case
+GDPR-2024-0275,Germany,DataStore,373872,2025-12-22,Art. 17 Right to erasure,"Violation of Art. 5 Data minimization. Fine: €373,872.",Art. 5 Data minimization case
+GDPR-2024-0276,Germany,Ecommerce BV,993550,2025-06-21,Art. 32 Security,"Violation of Art. 32 Security. Fine: €993,550.",Art. 5 Data minimization case
+GDPR-2024-0277,Italy,DataStore,493107,2025-10-09,Art. 33 Breach notification,"Violation of Art. 33 Breach notification. Fine: €493,107.",Art. 33 Breach notification case
+GDPR-2024-0278,Germany,AdTech GmbH,156310,2025-10-11,Art. 5 Data minimization,"Violation of Art. 32 Security. Fine: €156,310.",Art. 32 Security case
+GDPR-2024-0279,Italy,CloudSystems,877237,2025-12-06,Art. 6 Lawful processing,"Violation of Art. 32 Security. Fine: €877,237.",Art. 32 Security case
+GDPR-2024-0280,Spain,DataStore,39647152,2025-10-17,Art. 17 Right to erasure,"Violation of Art. 32 Security. Fine: €39,647,152.",Art. 33 Breach notification case
+GDPR-2024-0281,Italy,CloudSystems,245035,2025-10-30,Art. 33 Breach notification,"Violation of Art. 6 Lawful processing. Fine: €245,035.",Art. 5 Data minimization case
+GDPR-2024-0282,Germany,Ecommerce BV,51075,2025-11-30,Art. 35 DPIA,"Violation of Art. 33 Breach notification. Fine: €51,075.",Art. 17 Right to erasure case
+GDPR-2024-0283,Italy,AdTech GmbH,931826,2025-08-16,Art. 5 Data minimization,"Violation of Art. 5 Data minimization. Fine: €931,826.",Art. 5 Data minimization case
+GDPR-2024-0284,Italy,AdTech GmbH,21534,2026-01-26,Art. 35 DPIA,"Violation of Art. 17 Right to erasure. Fine: €21,534.",Art. 17 Right to erasure case
+GDPR-2024-0285,France,AdTech GmbH,9339123,2025-11-11,Art. 6 Lawful processing,"Violation of Art. 33 Breach notification. Fine: €9,339,123.",Art. 6 Lawful processing case
+GDPR-2024-0286,France,CloudSystems,27879981,2025-11-23,Art. 6 Lawful processing,"Violation of Art. 32 Security. Fine: €27,879,981.",Art. 33 Breach notification case
+GDPR-2024-0287,Spain,Ecommerce BV,535157,2025-05-01,Art. 33 Breach notification,"Violation of Art. 33 Breach notification. Fine: €535,157.",Art. 17 Right to erasure case
+GDPR-2024-0288,Netherlands,CloudSystems,624391,2025-04-12,Art. 5 Data minimization,"Violation of Art. 35 DPIA. Fine: €624,391.",Art. 5 Data minimization case
+GDPR-2024-0289,Spain,Ecommerce BV,12201794,2025-07-28,Art. 5 Data minimization,"Violation of Art. 6 Lawful processing. Fine: €12,201,794.",Art. 17 Right to erasure case
+GDPR-2024-0290,France,TechCorp,385983,2025-10-28,Art. 5 Data minimization,"Violation of Art. 5 Data minimization. Fine: €385,983.",Art. 33 Breach notification case
+GDPR-2024-0291,Netherlands,DataStore,150660,2026-02-03,Art. 32 Security,"Violation of Art. 33 Breach notification. Fine: €150,660.",Art. 5 Data minimization case
+GDPR-2024-0292,Italy,Ecommerce BV,595638,2025-10-14,Art. 6 Lawful processing,"Violation of Art. 32 Security. Fine: €595,638.",Art. 32 Security case
+GDPR-2024-0293,France,Ecommerce BV,18166443,2025-10-30,Art. 35 DPIA,"Violation of Art. 6 Lawful processing. Fine: €18,166,443.",Art. 17 Right to erasure case
+GDPR-2024-0294,Netherlands,CloudSystems,467789,2025-04-27,Art. 17 Right to erasure,"Violation of Art. 32 Security. Fine: €467,789.",Art. 5 Data minimization case
+GDPR-2024-0295,Italy,TechCorp,875003,2025-08-27,Art. 17 Right to erasure,"Violation of Art. 6 Lawful processing. Fine: €875,003.",Art. 5 Data minimization case
+GDPR-2024-0296,Italy,TechCorp,12357243,2025-11-27,Art. 6 Lawful processing,"Violation of Art. 6 Lawful processing. Fine: €12,357,243.",Art. 32 Security case
+GDPR-2024-0297,France,DataStore,284222,2025-05-19,Art. 17 Right to erasure,"Violation of Art. 35 DPIA. Fine: €284,222.",Art. 6 Lawful processing case
+GDPR-2024-0298,Italy,TechCorp,743448,2025-07-14,Art. 33 Breach notification,"Violation of Art. 17 Right to erasure. Fine: €743,448.",Art. 32 Security case
+GDPR-2024-0299,Germany,AdTech GmbH,221165,2025-06-01,Art. 17 Right to erasure,"Violation of Art. 35 DPIA. Fine: €221,165.",Art. 5 Data minimization case
+GDPR-2024-0300,Netherlands,TechCorp,608768,2025-07-08,Art. 32 Security,"Violation of Art. 32 Security. Fine: €608,768.",Art. 35 DPIA case
+GDPR-2024-0301,Spain,DataStore,13566433,2025-12-16,Art. 33 Breach notification,"Violation of Art. 35 DPIA. Fine: €13,566,433.",Art. 5 Data minimization case
+GDPR-2024-0302,Netherlands,Ecommerce BV,738237,2025-06-28,Art. 35 DPIA,"Violation of Art. 32 Security. Fine: €738,237.",Art. 35 DPIA case
+GDPR-2024-0303,Italy,TechCorp,15300484,2025-12-30,Art. 33 Breach notification,"Violation of Art. 17 Right to erasure. Fine: €15,300,484.",Art. 32 Security case
+GDPR-2024-0304,Italy,DataStore,750012,2025-09-17,Art. 5 Data minimization,"Violation of Art. 17 Right to erasure. Fine: €750,012.",Art. 33 Breach notification case
+GDPR-2024-0305,Germany,AdTech GmbH,895546,2025-04-10,Art. 35 DPIA,"Violation of Art. 33 Breach notification. Fine: €895,546.",Art. 6 Lawful processing case
+GDPR-2024-0306,France,DataStore,408676,2025-12-20,Art. 35 DPIA,"Violation of Art. 35 DPIA. Fine: €408,676.",Art. 5 Data minimization case
+GDPR-2024-0307,Italy,DataStore,16457375,2026-03-13,Art. 35 DPIA,"Violation of Art. 6 Lawful processing. Fine: €16,457,375.",Art. 17 Right to erasure case
+GDPR-2024-0308,Spain,Ecommerce BV,419494,2026-03-04,Art. 17 Right to erasure,"Violation of Art. 33 Breach notification. Fine: €419,494.",Art. 33 Breach notification case
+GDPR-2024-0309,Netherlands,TechCorp,102031,2025-11-13,Art. 32 Security,"Violation of Art. 33 Breach notification. Fine: €102,031.",Art. 35 DPIA case
+GDPR-2024-0310,Netherlands,DataStore,638695,2026-03-22,Art. 33 Breach notification,"Violation of Art. 35 DPIA. Fine: €638,695.",Art. 35 DPIA case
+GDPR-2024-0311,Netherlands,DataStore,544915,2026-02-06,Art. 35 DPIA,"Violation of Art. 35 DPIA. Fine: €544,915.",Art. 35 DPIA case
+GDPR-2024-0312,Italy,AdTech GmbH,967992,2025-09-02,Art. 5 Data minimization,"Violation of Art. 5 Data minimization. Fine: €967,992.",Art. 5 Data minimization case
+GDPR-2024-0313,Italy,AdTech GmbH,46425785,2025-09-08,Art. 32 Security,"Violation of Art. 33 Breach notification. Fine: €46,425,785.",Art. 32 Security case
+GDPR-2024-0314,Netherlands,DataStore,447352,2025-03-30,Art. 33 Breach notification,"Violation of Art. 32 Security. Fine: €447,352.",Art. 32 Security case
+GDPR-2024-0315,Netherlands,CloudSystems,870986,2026-03-16,Art. 32 Security,"Violation of Art. 17 Right to erasure. Fine: €870,986.",Art. 35 DPIA case
+GDPR-2024-0316,Netherlands,Ecommerce BV,39265,2025-10-18,Art. 17 Right to erasure,"Violation of Art. 35 DPIA. Fine: €39,265.",Art. 35 DPIA case
+GDPR-2024-0317,Italy,Ecommerce BV,778395,2025-04-29,Art. 33 Breach notification,"Violation of Art. 17 Right to erasure. Fine: €778,395.",Art. 32 Security case
+GDPR-2024-0318,Spain,AdTech GmbH,950274,2025-07-01,Art. 6 Lawful processing,"Violation of Art. 35 DPIA. Fine: €950,274.",Art. 6 Lawful processing case
+GDPR-2024-0319,Germany,DataStore,731711,2026-02-07,Art. 6 Lawful processing,"Violation of Art. 17 Right to erasure. Fine: €731,711.",Art. 35 DPIA case
+GDPR-2024-0320,Spain,AdTech GmbH,283235,2026-03-15,Art. 32 Security,"Violation of Art. 33 Breach notification. Fine: €283,235.",Art. 33 Breach notification case
+GDPR-2024-0321,Italy,TechCorp,973272,2025-10-25,Art. 33 Breach notification,"Violation of Art. 32 Security. Fine: €973,272.",Art. 32 Security case
+GDPR-2024-0322,Italy,CloudSystems,646433,2025-05-16,Art. 5 Data minimization,"Violation of Art. 6 Lawful processing. Fine: €646,433.",Art. 5 Data minimization case
+GDPR-2024-0323,Italy,CloudSystems,148083,2025-11-19,Art. 5 Data minimization,"Violation of Art. 6 Lawful processing. Fine: €148,083.",Art. 33 Breach notification case
+GDPR-2024-0324,Italy,AdTech GmbH,661999,2025-10-29,Art. 35 DPIA,"Violation of Art. 32 Security. Fine: €661,999.",Art. 17 Right to erasure case
+GDPR-2024-0325,France,AdTech GmbH,307356,2025-04-21,Art. 17 Right to erasure,"Violation of Art. 35 DPIA. Fine: €307,356.",Art. 5 Data minimization case
+GDPR-2024-0326,Italy,DataStore,944399,2026-02-16,Art. 5 Data minimization,"Violation of Art. 5 Data minimization. Fine: €944,399.",Art. 33 Breach notification case
+GDPR-2024-0327,France,Ecommerce BV,180282,2025-12-03,Art. 33 Breach notification,"Violation of Art. 6 Lawful processing. Fine: €180,282.",Art. 33 Breach notification case
+GDPR-2024-0328,Germany,CloudSystems,13175389,2025-08-03,Art. 33 Breach notification,"Violation of Art. 32 Security. Fine: €13,175,389.",Art. 33 Breach notification case
+GDPR-2024-0329,Italy,Ecommerce BV,3059750,2025-06-28,Art. 6 Lawful processing,"Violation of Art. 33 Breach notification. Fine: €3,059,750.",Art. 32 Security case
+GDPR-2024-0330,Netherlands,CloudSystems,760973,2026-01-03,Art. 35 DPIA,"Violation of Art. 17 Right to erasure. Fine: €760,973.",Art. 5 Data minimization case
+GDPR-2024-0331,Germany,CloudSystems,470448,2025-05-02,Art. 5 Data minimization,"Violation of Art. 35 DPIA. Fine: €470,448.",Art. 33 Breach notification case
+GDPR-2024-0332,Spain,AdTech GmbH,266961,2025-08-27,Art. 17 Right to erasure,"Violation of Art. 17 Right to erasure. Fine: €266,961.",Art. 17 Right to erasure case
+GDPR-2024-0333,Netherlands,Ecommerce BV,6471851,2026-03-17,Art. 32 Security,"Violation of Art. 35 DPIA. Fine: €6,471,851.",Art. 6 Lawful processing case
+GDPR-2024-0334,Italy,TechCorp,901466,2025-07-18,Art. 6 Lawful processing,"Violation of Art. 5 Data minimization. Fine: €901,466.",Art. 32 Security case
+GDPR-2024-0335,Germany,Ecommerce BV,18875055,2025-12-23,Art. 6 Lawful processing,"Violation of Art. 35 DPIA. Fine: €18,875,055.",Art. 33 Breach notification case
+GDPR-2024-0336,Germany,TechCorp,887958,2026-01-21,Art. 32 Security,"Violation of Art. 6 Lawful processing. Fine: €887,958.",Art. 35 DPIA case
+GDPR-2024-0337,Italy,AdTech GmbH,413002,2025-06-10,Art. 6 Lawful processing,"Violation of Art. 6 Lawful processing. Fine: €413,002.",Art. 6 Lawful processing case
+GDPR-2024-0338,Netherlands,CloudSystems,496652,2026-02-15,Art. 5 Data minimization,"Violation of Art. 17 Right to erasure. Fine: €496,652.",Art. 32 Security case
+GDPR-2024-0339,Italy,AdTech GmbH,981776,2025-10-14,Art. 33 Breach notification,"Violation of Art. 6 Lawful processing. Fine: €981,776.",Art. 33 Breach notification case
+GDPR-2024-0340,Italy,AdTech GmbH,337145,2025-04-07,Art. 35 DPIA,"Violation of Art. 33 Breach notification. Fine: €337,145.",Art. 17 Right to erasure case
+GDPR-2024-0341,Italy,TechCorp,397449,2026-01-28,Art. 33 Breach notification,"Violation of Art. 6 Lawful processing. Fine: €397,449.",Art. 35 DPIA case
+GDPR-2024-0342,Netherlands,AdTech GmbH,680962,2025-04-27,Art. 35 DPIA,"Violation of Art. 32 Security. Fine: €680,962.",Art. 17 Right to erasure case
+GDPR-2024-0343,Netherlands,CloudSystems,8521599,2025-05-10,Art. 32 Security,"Violation of Art. 32 Security. Fine: €8,521,599.",Art. 17 Right to erasure case
+GDPR-2024-0344,France,DataStore,411180,2025-08-15,Art. 5 Data minimization,"Violation of Art. 32 Security. Fine: €411,180.",Art. 17 Right to erasure case
+GDPR-2024-0345,Spain,DataStore,635703,2025-12-26,Art. 6 Lawful processing,"Violation of Art. 17 Right to erasure. Fine: €635,703.",Art. 33 Breach notification case
+GDPR-2024-0346,France,AdTech GmbH,543851,2025-10-27,Art. 32 Security,"Violation of Art. 35 DPIA. Fine: €543,851.",Art. 33 Breach notification case
+GDPR-2024-0347,France,AdTech GmbH,566379,2026-02-04,Art. 32 Security,"Violation of Art. 17 Right to erasure. Fine: €566,379.",Art. 32 Security case
+GDPR-2024-0348,France,AdTech GmbH,452075,2025-04-18,Art. 33 Breach notification,"Violation of Art. 6 Lawful processing. Fine: €452,075.",Art. 17 Right to erasure case
+GDPR-2024-0349,Spain,DataStore,163881,2025-09-05,Art. 35 DPIA,"Violation of Art. 6 Lawful processing. Fine: €163,881.",Art. 6 Lawful processing case
+GDPR-2024-0350,Netherlands,AdTech GmbH,999538,2026-01-26,Art. 35 DPIA,"Violation of Art. 32 Security. Fine: €999,538.",Art. 6 Lawful processing case
+GDPR-2024-0351,Netherlands,TechCorp,21134570,2025-04-16,Art. 32 Security,"Violation of Art. 35 DPIA. Fine: €21,134,570.",Art. 17 Right to erasure case
+GDPR-2024-0352,Netherlands,AdTech GmbH,355140,2026-01-15,Art. 32 Security,"Violation of Art. 6 Lawful processing. Fine: €355,140.",Art. 6 Lawful processing case
+GDPR-2024-0353,Italy,DataStore,896845,2025-10-22,Art. 6 Lawful processing,"Violation of Art. 35 DPIA. Fine: €896,845.",Art. 5 Data minimization case
+GDPR-2024-0354,Spain,TechCorp,294593,2025-09-18,Art. 6 Lawful processing,"Violation of Art. 5 Data minimization. Fine: €294,593.",Art. 5 Data minimization case
+GDPR-2024-0355,Italy,DataStore,756928,2025-11-07,Art. 35 DPIA,"Violation of Art. 33 Breach notification. Fine: €756,928.",Art. 5 Data minimization case
+GDPR-2024-0356,Spain,DataStore,899335,2025-06-24,Art. 35 DPIA,"Violation of Art. 35 DPIA. Fine: €899,335.",Art. 33 Breach notification case
+GDPR-2024-0357,France,AdTech GmbH,591828,2025-09-16,Art. 17 Right to erasure,"Violation of Art. 35 DPIA. Fine: €591,828.",Art. 17 Right to erasure case
+GDPR-2024-0358,France,TechCorp,599059,2025-12-27,Art. 6 Lawful processing,"Violation of Art. 35 DPIA. Fine: €599,059.",Art. 35 DPIA case
+GDPR-2024-0359,Germany,Ecommerce BV,703867,2025-06-29,Art. 6 Lawful processing,"Violation of Art. 32 Security. Fine: €703,867.",Art. 17 Right to erasure case
+GDPR-2024-0360,France,CloudSystems,3762190,2026-03-10,Art. 32 Security,"Violation of Art. 33 Breach notification. Fine: €3,762,190.",Art. 32 Security case
+GDPR-2024-0361,Italy,Ecommerce BV,942543,2025-09-24,Art. 17 Right to erasure,"Violation of Art. 5 Data minimization. Fine: €942,543.",Art. 6 Lawful processing case
+GDPR-2024-0362,Netherlands,CloudSystems,25510009,2025-05-07,Art. 32 Security,"Violation of Art. 33 Breach notification. Fine: €25,510,009.",Art. 32 Security case
+GDPR-2024-0363,Germany,DataStore,957595,2025-09-20,Art. 6 Lawful processing,"Violation of Art. 5 Data minimization. Fine: €957,595.",Art. 35 DPIA case
+GDPR-2024-0364,Germany,DataStore,7951431,2025-09-09,Art. 5 Data minimization,"Violation of Art. 33 Breach notification. Fine: €7,951,431.",Art. 17 Right to erasure case
+GDPR-2024-0365,France,DataStore,297677,2026-03-04,Art. 32 Security,"Violation of Art. 33 Breach notification. Fine: €297,677.",Art. 6 Lawful processing case
+GDPR-2024-0366,Germany,CloudSystems,447293,2025-07-14,Art. 17 Right to erasure,"Violation of Art. 17 Right to erasure. Fine: €447,293.",Art. 6 Lawful processing case
+GDPR-2024-0367,Italy,DataStore,446283,2026-02-14,Art. 33 Breach notification,"Violation of Art. 33 Breach notification. Fine: €446,283.",Art. 5 Data minimization case
+GDPR-2024-0368,Italy,TechCorp,684310,2025-04-26,Art. 32 Security,"Violation of Art. 6 Lawful processing. Fine: €684,310.",Art. 5 Data minimization case
+GDPR-2024-0369,Germany,AdTech GmbH,20874368,2025-10-07,Art. 33 Breach notification,"Violation of Art. 35 DPIA. Fine: €20,874,368.",Art. 17 Right to erasure case
+GDPR-2024-0370,Germany,TechCorp,8346807,2026-01-09,Art. 33 Breach notification,"Violation of Art. 35 DPIA. Fine: €8,346,807.",Art. 5 Data minimization case
+GDPR-2024-0371,Germany,Ecommerce BV,4267256,2025-04-25,Art. 33 Breach notification,"Violation of Art. 5 Data minimization. Fine: €4,267,256.",Art. 17 Right to erasure case
+GDPR-2024-0372,Netherlands,CloudSystems,809431,2026-01-31,Art. 5 Data minimization,"Violation of Art. 5 Data minimization. Fine: €809,431.",Art. 32 Security case
+GDPR-2024-0373,Germany,AdTech GmbH,598418,2025-12-26,Art. 35 DPIA,"Violation of Art. 33 Breach notification. Fine: €598,418.",Art. 6 Lawful processing case
+GDPR-2024-0374,Italy,Ecommerce BV,213380,2025-05-29,Art. 17 Right to erasure,"Violation of Art. 6 Lawful processing. Fine: €213,380.",Art. 5 Data minimization case
+GDPR-2024-0375,France,TechCorp,150716,2025-09-07,Art. 35 DPIA,"Violation of Art. 17 Right to erasure. Fine: €150,716.",Art. 17 Right to erasure case
+GDPR-2024-0376,Netherlands,CloudSystems,145769,2025-10-24,Art. 33 Breach notification,"Violation of Art. 17 Right to erasure. Fine: €145,769.",Art. 6 Lawful processing case
+GDPR-2024-0377,Netherlands,DataStore,878011,2025-10-10,Art. 17 Right to erasure,"Violation of Art. 17 Right to erasure. Fine: €878,011.",Art. 6 Lawful processing case
+GDPR-2024-0378,Germany,CloudSystems,478007,2025-09-06,Art. 35 DPIA,"Violation of Art. 17 Right to erasure. Fine: €478,007.",Art. 17 Right to erasure case
+GDPR-2024-0379,Italy,Ecommerce BV,316719,2026-02-24,Art. 35 DPIA,"Violation of Art. 17 Right to erasure. Fine: €316,719.",Art. 33 Breach notification case
+GDPR-2024-0380,Germany,CloudSystems,212996,2025-04-22,Art. 33 Breach notification,"Violation of Art. 17 Right to erasure. Fine: €212,996.",Art. 32 Security case
+GDPR-2024-0381,Italy,TechCorp,771673,2025-06-17,Art. 35 DPIA,"Violation of Art. 6 Lawful processing. Fine: €771,673.",Art. 32 Security case
+GDPR-2024-0382,France,TechCorp,198319,2026-01-17,Art. 33 Breach notification,"Violation of Art. 35 DPIA. Fine: €198,319.",Art. 33 Breach notification case
+GDPR-2024-0383,Italy,CloudSystems,368454,2025-06-23,Art. 35 DPIA,"Violation of Art. 35 DPIA. Fine: €368,454.",Art. 5 Data minimization case
+GDPR-2024-0384,Germany,Ecommerce BV,74076,2026-02-21,Art. 6 Lawful processing,"Violation of Art. 35 DPIA. Fine: €74,076.",Art. 5 Data minimization case
+GDPR-2024-0385,Italy,AdTech GmbH,444875,2025-04-23,Art. 17 Right to erasure,"Violation of Art. 35 DPIA. Fine: €444,875.",Art. 33 Breach notification case
+GDPR-2024-0386,Spain,CloudSystems,927435,2025-04-28,Art. 17 Right to erasure,"Violation of Art. 6 Lawful processing. Fine: €927,435.",Art. 5 Data minimization case
+GDPR-2024-0387,France,DataStore,594236,2026-01-16,Art. 17 Right to erasure,"Violation of Art. 5 Data minimization. Fine: €594,236.",Art. 17 Right to erasure case
+GDPR-2024-0388,Spain,AdTech GmbH,97174,2025-07-31,Art. 17 Right to erasure,"Violation of Art. 35 DPIA. Fine: €97,174.",Art. 6 Lawful processing case
+GDPR-2024-0389,Spain,Ecommerce BV,488046,2026-03-18,Art. 6 Lawful processing,"Violation of Art. 33 Breach notification. Fine: €488,046.",Art. 32 Security case
+GDPR-2024-0390,Italy,AdTech GmbH,634472,2025-07-15,Art. 17 Right to erasure,"Violation of Art. 32 Security. Fine: €634,472.",Art. 6 Lawful processing case
+GDPR-2024-0391,Italy,AdTech GmbH,471302,2026-03-11,Art. 33 Breach notification,"Violation of Art. 33 Breach notification. Fine: €471,302.",Art. 32 Security case
+GDPR-2024-0392,Netherlands,TechCorp,906843,2025-06-28,Art. 5 Data minimization,"Violation of Art. 5 Data minimization. Fine: €906,843.",Art. 5 Data minimization case
+GDPR-2024-0393,Germany,AdTech GmbH,177310,2025-07-19,Art. 35 DPIA,"Violation of Art. 32 Security. Fine: €177,310.",Art. 33 Breach notification case
+GDPR-2024-0394,Spain,CloudSystems,486593,2026-02-02,Art. 5 Data minimization,"Violation of Art. 6 Lawful processing. Fine: €486,593.",Art. 35 DPIA case
+GDPR-2024-0395,Germany,Ecommerce BV,4338708,2025-10-08,Art. 35 DPIA,"Violation of Art. 6 Lawful processing. Fine: €4,338,708.",Art. 32 Security case
+GDPR-2024-0396,Netherlands,AdTech GmbH,386616,2026-02-17,Art. 32 Security,"Violation of Art. 35 DPIA. Fine: €386,616.",Art. 5 Data minimization case
+GDPR-2024-0397,Italy,CloudSystems,375013,2025-07-15,Art. 5 Data minimization,"Violation of Art. 32 Security. Fine: €375,013.",Art. 33 Breach notification case
+GDPR-2024-0398,France,Ecommerce BV,8813668,2025-11-27,Art. 35 DPIA,"Violation of Art. 5 Data minimization. Fine: €8,813,668.",Art. 35 DPIA case
+GDPR-2024-0399,Spain,Ecommerce BV,588341,2026-03-23,Art. 6 Lawful processing,"Violation of Art. 5 Data minimization. Fine: €588,341.",Art. 32 Security case
+GDPR-2024-0400,Germany,Ecommerce BV,307855,2025-07-01,Art. 17 Right to erasure,"Violation of Art. 6 Lawful processing. Fine: €307,855.",Art. 35 DPIA case
+GDPR-2024-0401,Germany,CloudSystems,848276,2025-12-17,Art. 32 Security,"Violation of Art. 6 Lawful processing. Fine: €848,276.",Art. 5 Data minimization case
+GDPR-2024-0402,Spain,CloudSystems,248405,2026-03-02,Art. 33 Breach notification,"Violation of Art. 5 Data minimization. Fine: €248,405.",Art. 35 DPIA case
+GDPR-2024-0403,Italy,Ecommerce BV,348160,2025-04-24,Art. 5 Data minimization,"Violation of Art. 6 Lawful processing. Fine: €348,160.",Art. 32 Security case
+GDPR-2024-0404,Italy,CloudSystems,24424487,2026-03-25,Art. 35 DPIA,"Violation of Art. 35 DPIA. Fine: €24,424,487.",Art. 5 Data minimization case
+GDPR-2024-0405,Netherlands,DataStore,578338,2025-08-22,Art. 32 Security,"Violation of Art. 5 Data minimization. Fine: €578,338.",Art. 32 Security case
+GDPR-2024-0406,Germany,TechCorp,380132,2026-03-03,Art. 6 Lawful processing,"Violation of Art. 17 Right to erasure. Fine: €380,132.",Art. 32 Security case
+GDPR-2024-0407,Netherlands,CloudSystems,473262,2026-01-21,Art. 17 Right to erasure,"Violation of Art. 5 Data minimization. Fine: €473,262.",Art. 17 Right to erasure case
+GDPR-2024-0408,Netherlands,Ecommerce BV,346900,2025-10-24,Art. 32 Security,"Violation of Art. 5 Data minimization. Fine: €346,900.",Art. 35 DPIA case
+GDPR-2024-0409,Spain,DataStore,1613749,2025-10-27,Art. 32 Security,"Violation of Art. 5 Data minimization. Fine: €1,613,749.",Art. 35 DPIA case
+GDPR-2024-0410,France,Ecommerce BV,565777,2025-07-06,Art. 6 Lawful processing,"Violation of Art. 35 DPIA. Fine: €565,777.",Art. 5 Data minimization case
+GDPR-2024-0411,Germany,CloudSystems,758617,2025-04-06,Art. 32 Security,"Violation of Art. 17 Right to erasure. Fine: €758,617.",Art. 17 Right to erasure case
+GDPR-2024-0412,Netherlands,Ecommerce BV,128017,2026-02-19,Art. 5 Data minimization,"Violation of Art. 17 Right to erasure. Fine: €128,017.",Art. 17 Right to erasure case
+GDPR-2024-0413,Spain,Ecommerce BV,17446169,2026-01-18,Art. 33 Breach notification,"Violation of Art. 5 Data minimization. Fine: €17,446,169.",Art. 17 Right to erasure case
+GDPR-2024-0414,Spain,AdTech GmbH,531837,2025-05-09,Art. 32 Security,"Violation of Art. 33 Breach notification. Fine: €531,837.",Art. 6 Lawful processing case
+GDPR-2024-0415,Italy,Ecommerce BV,131594,2025-09-08,Art. 32 Security,"Violation of Art. 5 Data minimization. Fine: €131,594.",Art. 33 Breach notification case
+GDPR-2024-0416,France,AdTech GmbH,499799,2026-03-27,Art. 5 Data minimization,"Violation of Art. 33 Breach notification. Fine: €499,799.",Art. 6 Lawful processing case
+GDPR-2024-0417,Netherlands,TechCorp,670167,2025-07-25,Art. 5 Data minimization,"Violation of Art. 6 Lawful processing. Fine: €670,167.",Art. 33 Breach notification case
+GDPR-2024-0418,France,CloudSystems,817633,2026-02-02,Art. 32 Security,"Violation of Art. 17 Right to erasure. Fine: €817,633.",Art. 5 Data minimization case
+GDPR-2024-0419,Germany,AdTech GmbH,6765544,2026-03-09,Art. 35 DPIA,"Violation of Art. 17 Right to erasure. Fine: €6,765,544.",Art. 33 Breach notification case
+GDPR-2024-0420,Germany,Ecommerce BV,757691,2025-09-12,Art. 35 DPIA,"Violation of Art. 6 Lawful processing. Fine: €757,691.",Art. 32 Security case
+GDPR-2024-0421,Netherlands,CloudSystems,431741,2025-08-21,Art. 33 Breach notification,"Violation of Art. 33 Breach notification. Fine: €431,741.",Art. 5 Data minimization case
+GDPR-2024-0422,Germany,CloudSystems,521764,2026-01-17,Art. 32 Security,"Violation of Art. 33 Breach notification. Fine: €521,764.",Art. 33 Breach notification case
+GDPR-2024-0423,France,Ecommerce BV,762443,2026-01-18,Art. 33 Breach notification,"Violation of Art. 6 Lawful processing. Fine: €762,443.",Art. 17 Right to erasure case
+GDPR-2024-0424,Spain,TechCorp,549628,2025-06-07,Art. 5 Data minimization,"Violation of Art. 33 Breach notification. Fine: €549,628.",Art. 6 Lawful processing case
+GDPR-2024-0425,Germany,DataStore,611472,2025-07-29,Art. 35 DPIA,"Violation of Art. 35 DPIA. Fine: €611,472.",Art. 35 DPIA case
+GDPR-2024-0426,Spain,DataStore,978914,2026-01-13,Art. 35 DPIA,"Violation of Art. 32 Security. Fine: €978,914.",Art. 17 Right to erasure case
+GDPR-2024-0427,France,AdTech GmbH,281337,2025-07-29,Art. 5 Data minimization,"Violation of Art. 33 Breach notification. Fine: €281,337.",Art. 32 Security case
+GDPR-2024-0428,Italy,AdTech GmbH,177874,2025-09-28,Art. 35 DPIA,"Violation of Art. 32 Security. Fine: €177,874.",Art. 32 Security case
+GDPR-2024-0429,Spain,Ecommerce BV,903118,2025-08-04,Art. 6 Lawful processing,"Violation of Art. 5 Data minimization. Fine: €903,118.",Art. 32 Security case
+GDPR-2024-0430,Spain,CloudSystems,297759,2025-05-04,Art. 17 Right to erasure,"Violation of Art. 5 Data minimization. Fine: €297,759.",Art. 32 Security case
+GDPR-2024-0431,Netherlands,TechCorp,252405,2025-12-17,Art. 5 Data minimization,"Violation of Art. 32 Security. Fine: €252,405.",Art. 6 Lawful processing case
+GDPR-2024-0432,Netherlands,Ecommerce BV,792516,2025-11-04,Art. 32 Security,"Violation of Art. 6 Lawful processing. Fine: €792,516.",Art. 35 DPIA case
+GDPR-2024-0433,France,CloudSystems,992653,2025-04-24,Art. 6 Lawful processing,"Violation of Art. 33 Breach notification. Fine: €992,653.",Art. 6 Lawful processing case
+GDPR-2024-0434,Germany,AdTech GmbH,672213,2025-03-31,Art. 17 Right to erasure,"Violation of Art. 5 Data minimization. Fine: €672,213.",Art. 35 DPIA case
+GDPR-2024-0435,Spain,TechCorp,541343,2026-03-29,Art. 5 Data minimization,"Violation of Art. 5 Data minimization. Fine: €541,343.",Art. 17 Right to erasure case
+GDPR-2024-0436,Italy,CloudSystems,8338547,2025-04-11,Art. 32 Security,"Violation of Art. 32 Security. Fine: €8,338,547.",Art. 32 Security case
+GDPR-2024-0437,Netherlands,DataStore,5867403,2025-11-11,Art. 32 Security,"Violation of Art. 6 Lawful processing. Fine: €5,867,403.",Art. 35 DPIA case
+GDPR-2024-0438,Netherlands,TechCorp,14638600,2026-03-22,Art. 32 Security,"Violation of Art. 6 Lawful processing. Fine: €14,638,600.",Art. 5 Data minimization case
+GDPR-2024-0439,Italy,DataStore,435532,2026-01-05,Art. 6 Lawful processing,"Violation of Art. 35 DPIA. Fine: €435,532.",Art. 32 Security case
+GDPR-2024-0440,Spain,CloudSystems,25683457,2025-08-27,Art. 5 Data minimization,"Violation of Art. 5 Data minimization. Fine: €25,683,457.",Art. 5 Data minimization case
+GDPR-2024-0441,Germany,TechCorp,887905,2025-06-29,Art. 5 Data minimization,"Violation of Art. 6 Lawful processing. Fine: €887,905.",Art. 32 Security case
+GDPR-2024-0442,France,Ecommerce BV,349128,2026-01-11,Art. 17 Right to erasure,"Violation of Art. 32 Security. Fine: €349,128.",Art. 33 Breach notification case
+GDPR-2024-0443,Germany,CloudSystems,234057,2025-09-02,Art. 6 Lawful processing,"Violation of Art. 5 Data minimization. Fine: €234,057.",Art. 32 Security case
+GDPR-2024-0444,Germany,TechCorp,934248,2025-07-07,Art. 32 Security,"Violation of Art. 35 DPIA. Fine: €934,248.",Art. 17 Right to erasure case
+GDPR-2024-0445,Spain,AdTech GmbH,62865,2026-02-28,Art. 33 Breach notification,"Violation of Art. 32 Security. Fine: €62,865.",Art. 33 Breach notification case
+GDPR-2024-0446,France,CloudSystems,728901,2025-05-26,Art. 6 Lawful processing,"Violation of Art. 35 DPIA. Fine: €728,901.",Art. 33 Breach notification case
+GDPR-2024-0447,Spain,CloudSystems,834041,2025-05-16,Art. 6 Lawful processing,"Violation of Art. 17 Right to erasure. Fine: €834,041.",Art. 17 Right to erasure case
+GDPR-2024-0448,Netherlands,CloudSystems,433270,2026-03-01,Art. 35 DPIA,"Violation of Art. 33 Breach notification. Fine: €433,270.",Art. 17 Right to erasure case
+GDPR-2024-0449,Italy,TechCorp,337520,2025-10-25,Art. 5 Data minimization,"Violation of Art. 35 DPIA. Fine: €337,520.",Art. 17 Right to erasure case
+GDPR-2024-0450,Netherlands,AdTech GmbH,618510,2025-04-06,Art. 6 Lawful processing,"Violation of Art. 6 Lawful processing. Fine: €618,510.",Art. 32 Security case
+GDPR-2024-0451,Germany,DataStore,889749,2026-03-07,Art. 32 Security,"Violation of Art. 17 Right to erasure. Fine: €889,749.",Art. 32 Security case
+GDPR-2024-0452,Germany,Ecommerce BV,869822,2026-01-28,Art. 17 Right to erasure,"Violation of Art. 32 Security. Fine: €869,822.",Art. 32 Security case
+GDPR-2024-0453,Spain,Ecommerce BV,10501953,2026-01-11,Art. 32 Security,"Violation of Art. 17 Right to erasure. Fine: €10,501,953.",Art. 33 Breach notification case
+GDPR-2024-0454,France,Ecommerce BV,749801,2025-05-21,Art. 17 Right to erasure,"Violation of Art. 32 Security. Fine: €749,801.",Art. 33 Breach notification case
+GDPR-2024-0455,France,Ecommerce BV,14496307,2026-01-09,Art. 35 DPIA,"Violation of Art. 17 Right to erasure. Fine: €14,496,307.",Art. 35 DPIA case
+GDPR-2024-0456,Spain,CloudSystems,215254,2025-11-06,Art. 35 DPIA,"Violation of Art. 5 Data minimization. Fine: €215,254.",Art. 5 Data minimization case
+GDPR-2024-0457,Spain,AdTech GmbH,845803,2026-02-16,Art. 17 Right to erasure,"Violation of Art. 33 Breach notification. Fine: €845,803.",Art. 32 Security case
+GDPR-2024-0458,France,TechCorp,56386,2026-03-18,Art. 17 Right to erasure,"Violation of Art. 35 DPIA. Fine: €56,386.",Art. 33 Breach notification case
+GDPR-2024-0459,Spain,AdTech GmbH,684823,2026-01-16,Art. 6 Lawful processing,"Violation of Art. 6 Lawful processing. Fine: €684,823.",Art. 17 Right to erasure case
+GDPR-2024-0460,France,AdTech GmbH,512743,2025-12-07,Art. 5 Data minimization,"Violation of Art. 33 Breach notification. Fine: €512,743.",Art. 5 Data minimization case
+GDPR-2024-0461,Netherlands,AdTech GmbH,706686,2025-05-26,Art. 33 Breach notification,"Violation of Art. 5 Data minimization. Fine: €706,686.",Art. 5 Data minimization case
+GDPR-2024-0462,France,DataStore,555573,2026-02-08,Art. 17 Right to erasure,"Violation of Art. 17 Right to erasure. Fine: €555,573.",Art. 33 Breach notification case
+GDPR-2024-0463,Germany,CloudSystems,343154,2025-05-06,Art. 17 Right to erasure,"Violation of Art. 35 DPIA. Fine: €343,154.",Art. 35 DPIA case
+GDPR-2024-0464,Italy,AdTech GmbH,391982,2025-12-09,Art. 6 Lawful processing,"Violation of Art. 6 Lawful processing. Fine: €391,982.",Art. 5 Data minimization case
+GDPR-2024-0465,Spain,DataStore,119548,2025-07-12,Art. 33 Breach notification,"Violation of Art. 17 Right to erasure. Fine: €119,548.",Art. 35 DPIA case
+GDPR-2024-0466,Spain,DataStore,969699,2026-02-11,Art. 5 Data minimization,"Violation of Art. 17 Right to erasure. Fine: €969,699.",Art. 5 Data minimization case
+GDPR-2024-0467,Italy,Ecommerce BV,771792,2026-02-24,Art. 6 Lawful processing,"Violation of Art. 33 Breach notification. Fine: €771,792.",Art. 33 Breach notification case
+GDPR-2024-0468,France,AdTech GmbH,231060,2025-04-09,Art. 6 Lawful processing,"Violation of Art. 33 Breach notification. Fine: €231,060.",Art. 5 Data minimization case
+GDPR-2024-0469,Spain,Ecommerce BV,555097,2025-10-11,Art. 32 Security,"Violation of Art. 33 Breach notification. Fine: €555,097.",Art. 6 Lawful processing case
+GDPR-2024-0470,Netherlands,Ecommerce BV,18388512,2025-08-29,Art. 5 Data minimization,"Violation of Art. 17 Right to erasure. Fine: €18,388,512.",Art. 32 Security case
+GDPR-2024-0471,Netherlands,TechCorp,40343923,2025-07-21,Art. 32 Security,"Violation of Art. 33 Breach notification. Fine: €40,343,923.",Art. 6 Lawful processing case
+GDPR-2024-0472,Spain,TechCorp,788362,2025-04-19,Art. 35 DPIA,"Violation of Art. 32 Security. Fine: €788,362.",Art. 35 DPIA case
+GDPR-2024-0473,France,CloudSystems,124482,2025-10-30,Art. 35 DPIA,"Violation of Art. 5 Data minimization. Fine: €124,482.",Art. 32 Security case
+GDPR-2024-0474,Italy,Ecommerce BV,677589,2025-04-15,Art. 33 Breach notification,"Violation of Art. 33 Breach notification. Fine: €677,589.",Art. 35 DPIA case
+GDPR-2024-0475,Spain,CloudSystems,133070,2025-07-28,Art. 33 Breach notification,"Violation of Art. 32 Security. Fine: €133,070.",Art. 6 Lawful processing case
+GDPR-2024-0476,Italy,DataStore,524593,2025-10-12,Art. 33 Breach notification,"Violation of Art. 6 Lawful processing. Fine: €524,593.",Art. 33 Breach notification case
+GDPR-2024-0477,Italy,TechCorp,214726,2025-09-04,Art. 5 Data minimization,"Violation of Art. 6 Lawful processing. Fine: €214,726.",Art. 5 Data minimization case
+GDPR-2024-0478,Netherlands,CloudSystems,466986,2025-12-30,Art. 17 Right to erasure,"Violation of Art. 32 Security. Fine: €466,986.",Art. 32 Security case
+GDPR-2024-0479,Germany,CloudSystems,10323928,2026-02-25,Art. 17 Right to erasure,"Violation of Art. 32 Security. Fine: €10,323,928.",Art. 35 DPIA case
+GDPR-2024-0480,Italy,TechCorp,480049,2025-05-06,Art. 33 Breach notification,"Violation of Art. 6 Lawful processing. Fine: €480,049.",Art. 6 Lawful processing case
+GDPR-2024-0481,Netherlands,Ecommerce BV,10388773,2026-02-01,Art. 33 Breach notification,"Violation of Art. 5 Data minimization. Fine: €10,388,773.",Art. 6 Lawful processing case
+GDPR-2024-0482,Germany,AdTech GmbH,699172,2025-11-19,Art. 6 Lawful processing,"Violation of Art. 33 Breach notification. Fine: €699,172.",Art. 33 Breach notification case
+GDPR-2024-0483,France,Ecommerce BV,606441,2025-11-22,Art. 32 Security,"Violation of Art. 6 Lawful processing. Fine: €606,441.",Art. 5 Data minimization case
+GDPR-2024-0484,Germany,AdTech GmbH,725382,2025-06-22,Art. 6 Lawful processing,"Violation of Art. 5 Data minimization. Fine: €725,382.",Art. 17 Right to erasure case
+GDPR-2024-0485,Italy,DataStore,276266,2026-03-14,Art. 6 Lawful processing,"Violation of Art. 5 Data minimization. Fine: €276,266.",Art. 33 Breach notification case
+GDPR-2024-0486,Spain,CloudSystems,991502,2025-10-19,Art. 33 Breach notification,"Violation of Art. 17 Right to erasure. Fine: €991,502.",Art. 35 DPIA case
+GDPR-2024-0487,Germany,CloudSystems,643839,2025-08-23,Art. 35 DPIA,"Violation of Art. 32 Security. Fine: €643,839.",Art. 17 Right to erasure case
+GDPR-2024-0488,Germany,CloudSystems,304694,2025-12-21,Art. 32 Security,"Violation of Art. 32 Security. Fine: €304,694.",Art. 33 Breach notification case
+GDPR-2024-0489,Germany,Ecommerce BV,277273,2026-01-09,Art. 35 DPIA,"Violation of Art. 6 Lawful processing. Fine: €277,273.",Art. 6 Lawful processing case
+GDPR-2024-0490,France,Ecommerce BV,158153,2026-02-10,Art. 35 DPIA,"Violation of Art. 35 DPIA. Fine: €158,153.",Art. 35 DPIA case
+GDPR-2024-0491,France,AdTech GmbH,803914,2026-03-25,Art. 35 DPIA,"Violation of Art. 5 Data minimization. Fine: €803,914.",Art. 35 DPIA case
+GDPR-2024-0492,Netherlands,CloudSystems,158597,2025-08-29,Art. 6 Lawful processing,"Violation of Art. 17 Right to erasure. Fine: €158,597.",Art. 17 Right to erasure case
+GDPR-2024-0493,Netherlands,TechCorp,19820332,2025-12-20,Art. 35 DPIA,"Violation of Art. 6 Lawful processing. Fine: €19,820,332.",Art. 6 Lawful processing case
+GDPR-2024-0494,Netherlands,Ecommerce BV,1605369,2025-09-18,Art. 35 DPIA,"Violation of Art. 33 Breach notification. Fine: €1,605,369.",Art. 32 Security case
+GDPR-2024-0495,Germany,CloudSystems,706476,2025-07-29,Art. 33 Breach notification,"Violation of Art. 6 Lawful processing. Fine: €706,476.",Art. 35 DPIA case
+GDPR-2024-0496,Germany,DataStore,30588078,2025-06-15,Art. 35 DPIA,"Violation of Art. 6 Lawful processing. Fine: €30,588,078.",Art. 6 Lawful processing case
+GDPR-2024-0497,France,CloudSystems,1322464,2025-04-25,Art. 6 Lawful processing,"Violation of Art. 33 Breach notification. Fine: €1,322,464.",Art. 6 Lawful processing case
+GDPR-2024-0498,Netherlands,Ecommerce BV,899447,2025-12-18,Art. 33 Breach notification,"Violation of Art. 33 Breach notification. Fine: €899,447.",Art. 6 Lawful processing case
+GDPR-2024-0499,Netherlands,Ecommerce BV,93459,2025-11-24,Art. 17 Right to erasure,"Violation of Art. 6 Lawful processing. Fine: €93,459.",Art. 35 DPIA case

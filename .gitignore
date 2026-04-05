@@ -1,0 +1,17 @@
+# Virtual environments
+venv/
+env/
+v/
+__pycache__/
+*.pyc
+
+# Large data files
+*.pkl
+*.parquet
+*.zip
+*.jar
+
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store
